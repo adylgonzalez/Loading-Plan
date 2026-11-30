@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1150",
+      "type": "2kg",
+      "title": "Flat",
+      "formula": "46*25",
+      "plate": "KDZ 401V",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "bay": "1",
+      "invoice": "Stanley Naphtali",
+      "status": "unfinished"
+    },
+    {
       "bales": "500",
       "type": "2kg",
       "title": ".",
