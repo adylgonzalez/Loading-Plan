@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "580",
+      "type": "All",
+      "title": "Gil",
+      "formula": "40*2+50*6+45*4+20",
+      "plate": "KCL 555Z",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "bay": "4",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "590",
       "type": "2kg",
       "title": "10 wheeler",
