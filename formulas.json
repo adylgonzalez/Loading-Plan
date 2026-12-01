@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1230",
+      "type": "2kg",
+      "title": ".",
+      "formula": "50*5+49*20",
+      "plate": "KDU 994R",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "2",
+      "invoice": "Barongo - omar",
+      "status": "unfinished"
+    },
+    {
       "bales": "1150",
       "type": "2kg",
       "title": "Flat",
