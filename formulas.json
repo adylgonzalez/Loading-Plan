@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1200",
+      "type": "2kg+1kg",
+      "title": ".",
+      "formula": "46*5+62*12+57*3+55",
+      "plate": "KCM 109Y",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "bay": "1",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "1240",
       "type": "2kg",
       "title": ".",
