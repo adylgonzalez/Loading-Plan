@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1220",
+      "type": "All",
+      "title": ".",
+      "formula": "51*20+50*4",
+      "plate": "KDU 990R",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "1",
+      "invoice": "Isogol- ologi",
+      "status": "unfinished"
+    },
+    {
       "bales": "1150",
       "type": "2kg",
       "title": "Flat",
