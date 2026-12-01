@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1200",
+      "type": "2kg",
+      "title": ".",
+      "formula": "48*8+49*16+32",
+      "plate": "KDY 026S",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "3",
+      "invoice": "Chege - ogega",
+      "status": "unfinished"
+    },
+    {
       "bales": "1220",
       "type": "All",
       "title": ".",
