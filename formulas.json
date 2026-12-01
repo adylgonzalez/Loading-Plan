@@ -3,6 +3,18 @@
     {
       "bales": "1200",
       "type": "2kg",
+      "title": "Flat",
+      "formula": "48*25",
+      "plate": "KDU 993R",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "1",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
+      "bales": "1200",
+      "type": "2kg",
       "title": ".",
       "formula": "36*10+56*15",
       "plate": "KDS 809Q",
