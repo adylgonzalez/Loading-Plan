@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1150",
+      "type": "2kg",
+      "title": ".",
+      "formula": "30*3+40+50*19+40+30",
+      "plate": "KCK 187V",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "1",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "1200",
       "type": "2kg",
       "title": "Flat",
