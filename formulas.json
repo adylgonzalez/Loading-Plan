@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1200",
+      "type": "2kg",
+      "title": ".",
+      "formula": "36*10+56*15",
+      "plate": "KDS 809Q",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "2",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "1230",
       "type": "2kg",
       "title": ".",
