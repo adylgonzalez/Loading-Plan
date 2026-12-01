@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1220",
+      "type": "All",
+      "title": "Ajab HBF",
+      "formula": "40+45*4+50*20",
+      "plate": "KDQ 076M",
+      "date": "",
+      "dateDisplay": "",
+      "bay": "",
+      "invoice": "INV 123",
+      "status": "done"
+    },
+    {
       "bales": "1150",
       "type": "2kg",
       "title": "Tipper",
@@ -10,7 +22,7 @@
       "dateDisplay": "30 Nov 2026",
       "bay": "1",
       "invoice": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "bales": "1200",
