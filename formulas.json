@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1200",
+      "type": "2kg",
+      "title": "Flat",
+      "formula": "48*25",
+      "plate": "KCG 314N",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "2",
+      "invoice": "Philip Odongo",
+      "status": "unfinished"
+    },
+    {
       "bales": "1230",
       "type": "2kg",
       "title": ".",
