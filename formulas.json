@@ -2,6 +2,18 @@
   "formulas": [
     {
       "bales": "1150",
+      "type": "2kg",
+      "title": "Flat",
+      "formula": "46*25",
+      "plate": "KCY 135F",
+      "date": "2026-12-01",
+      "dateDisplay": "1 Dec 2026",
+      "bay": "2",
+      "invoice": "Barongo - Omar",
+      "status": "unfinished"
+    },
+    {
+      "bales": "1150",
       "type": "2kg+1kg",
       "title": "Terrius 24",
       "formula": "30*3+36+53*17+41*3",
