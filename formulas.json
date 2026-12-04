@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1230",
+      "type": "2kg+0.5kg",
+      "title": "1k 1030 0.5 400",
+      "formula": "54*11+53*12",
+      "plate": "KDZ 492A",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "6",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "470",
       "type": "2kg+1kg",
       "title": ".",
