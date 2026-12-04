@@ -46,11 +46,22 @@ button{background:#0b6e4f;color:white;border:none;font-weight:bold;cursor:pointe
 .homeHint{text-align:center;color:#666;font-size:13px;padding:10px}
 .sectionLabel{font-size:12px;font-weight:bold;color:#0b6e4f;margin-top:10px;text-transform:uppercase}
 .formulaSelect{background:#fff3cd;border:1px solid #ff9800;font-weight:bold}
-.groupBadge{background:#0b6e4f;color:white;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
 .offlineBar{background:#c0392b;color:white;text-align:center;padding:8px;font-size:13px;font-weight:bold;display:none}
-.checkRow{display:flex;gap:8px;align-items:center;background:#fff3cd;border:1px solid #ff9800;border-radius:8px;padding:8px;margin:6px 0}
-.checkRow label{flex:1;display:flex;gap:6px;align-items:center;font-weight:bold;font-size:15px;cursor:pointer}
+.checkRow{display:flex;gap:8px;align-items:center;background:#fff3cd;border:1px solid #ff9800;border-radius:8px;padding:8px;margin:6px 0;flex-wrap:wrap}
+.checkRow label{flex:1;display:flex;gap:6px;align-items:center;font-weight:bold;font-size:15px;cursor:pointer;min-width:80px}
 .checkRow input{width:22px;height:22px;margin:0;accent-color:#0b6e4f}
+.docRow{display:flex;gap:8px;flex-wrap:wrap;background:#e3f2fd;border:1px solid #1565c0;border-radius:8px;padding:8px;margin:6px 0}
+.docRow label{flex:1;display:flex;gap:6px;align-items:center;font-weight:bold;font-size:14px;cursor:pointer;min-width:90px;color:#0b6e4f}
+.docRow input{width:20px;height:20px;margin:0;accent-color:#1565c0}
+.breakdownRow{display:flex;gap:6px;align-items:center;margin:4px 0}
+.breakdownRow span{flex:0 0 60px;padding:8px;font-weight:bold;color:#0b6e4f;text-align:center;background:#e8f5e9;border-radius:8px;font-size:14px}
+.breakdownRow input{margin:0;flex:1}
+.breakdownSum{font-size:13px;font-weight:bold;margin-top:4px;padding:6px 8px;border-radius:6px}
+.breakdownSum.ok{background:#e8f5e9;color:#0b6e4f}
+.breakdownSum.warn{background:#fff3cd;color:#a05a00}
+.notesBox{background:#fff3cd;padding:6px 8px;border-radius:6px;margin:4px 0;font-size:13px}
+.breakdownChip{display:inline-block;background:#e8f5e9;color:#0b6e4f;padding:3px 8px;border-radius:12px;font-size:12px;margin:2px;font-weight:bold}
+.docChip{display:inline-block;background:#e3f2fd;color:#1565c0;padding:3px 8px;border-radius:12px;font-size:12px;margin:2px}
 </style>
 </head>
 <body>
@@ -100,7 +111,56 @@ button{background:#0b6e4f;color:white;border:none;font-weight:bold;cursor:pointe
 <input id="importFile" type="file" accept=".json,application/json" onchange="importJSON(this)" style="display:none">
 </div></div>
 
-<div id="addModal" class="modal"><div class="modalBox"><button class="closeBtn" onclick="closeModal('addModal'); cancelEdit();">X</button><h3 id="addModalTitle">➕ Add New Formula</h3><div id="editingBanner" class="editingBanner" style="display:none">✏️ Editing</div><div class="sectionLabel">1. Bales First - Then Pick Formula</div><input id="bales" type="number" inputmode="numeric" step="1" placeholder="Total Bales e.g. 1220" oninput="previewCalc(); updateAddFormulaDropdown();"><label class="small"><b>Saved formulas for this bales:</b></label><select id="savedFormulaSelect" class="formulaSelect" onchange="pickSavedFormula()"><option value="">-- First enter Number of Bales --</option></select><div id="savedFormulaHint" class="small">Enter bales to see saved formulas</div><div class="sectionLabel">2. Type - Tick What Is Loading</div><div class="checkRow"><label><input type="checkbox" id="type2kg" checked> 2kg</label><label><input type="checkbox" id="type1kg"> 1kg</label><label><input type="checkbox" id="type05kg"> 0.5kg</label></div><div class="small" id="typeHint">Tick 1, 2 or all 3 - e.g. 2kg + 1kg only, or 2kg + 0.5kg only</div><div class="sectionLabel">3. Formula Details</div><input id="title" placeholder="Formula Name e.g. Ajab HBF"><textarea id="formula" rows="4" placeholder="Write formula e.g. 40+45*4+50*20" oninput="previewCalc()"></textarea><div id="calcPreview" class="calcPreview">Enter bales + formula to check if it adds up</div><div class="sectionLabel">4. Car / Loading Details</div><input id="plate" placeholder="Number Plate e.g. KDQ 076M"><label class="small"><b>Date (optional):</b></label><input id="date" type="date"><input id="bay" placeholder="Bay (optional) e.g. Bay 1"><input id="invoice" placeholder="Invoice (optional) e.g. INV 123"><label class="small"><b>Status:</b></label><select id="status"><option value="unfinished">⏳ Unfinished - Still Loading</option><option value="done">✅ Done - Loaded</option></select><button id="saveFormulaBtn" onclick="add()">+ SAVE FORMULA</button><button id="cancelEditBtn" style="background:#eee;color:#333;display:none" onclick="cancelEdit()">Cancel Edit - Add as New Instead</button></div></div>
+<div id="addModal" class="modal"><div class="modalBox">
+<button class="closeBtn" onclick="closeModal('addModal'); resetAddForm();">X</button>
+<h3 id="addModalTitle">➕ Add New Formula</h3>
+<div id="editingBanner" class="editingBanner" style="display:none">✏️ Editing</div>
+
+<div class="sectionLabel">1. Total Bales</div>
+<input id="bales" type="number" inputmode="numeric" step="1" placeholder="Total Bales e.g. 1220" oninput="onBalesInput()">
+
+<div class="sectionLabel">2. Type - Tick What Is Loading</div>
+<div class="checkRow">
+  <label><input type="checkbox" id="type2kg" checked onchange="onTypeChange()"> 2kg</label>
+  <label><input type="checkbox" id="type1kg" onchange="onTypeChange()"> 1kg</label>
+  <label><input type="checkbox" id="type05kg" onchange="onTypeChange()"> 0.5kg</label>
+</div>
+<div id="typeBreakdown"></div>
+<textarea id="loadingNotes" rows="2" placeholder="Optional notes - what is loading, instructions, etc." style="margin-top:6px"></textarea>
+
+<div class="sectionLabel">3. Saved Formula for this Bales + Type</div>
+<select id="savedFormulaSelect" class="formulaSelect" onchange="pickSavedFormula()"><option value="">-- Enter bales + pick type first --</option></select>
+<div id="savedFormulaHint" class="small">Enter bales and tick type to see saved formulas</div>
+
+<div class="sectionLabel">4. Formula Details</div>
+<textarea id="formula" rows="4" placeholder="Write formula e.g. 40+45*4+50*20" oninput="previewCalc()"></textarea>
+<div id="calcPreview" class="calcPreview">Enter bales + formula to check if it adds up</div>
+
+<div class="sectionLabel">5. Car / Loading Details</div>
+<input id="plate" placeholder="Number Plate e.g. KDQ 076M">
+<label class="small"><b>Date &amp; Time (time auto-fills):</b></label>
+<div class="row">
+  <input id="date" type="date" onchange="autoFillTime()" style="flex:2;margin:6px 0">
+  <input id="time" type="time" style="flex:1;margin:6px 0">
+</div>
+<input id="bay" placeholder="Bay (optional) e.g. Bay 1">
+<input id="loaders" placeholder="Loaders (optional) e.g. John, Peter">
+
+<div class="sectionLabel">6. Order Type / Documents</div>
+<div class="docRow">
+  <label><input type="checkbox" id="docInvoice" onchange="toggleDocFields()"> 📄 Invoice</label>
+  <label><input type="checkbox" id="docEmpty" onchange="toggleDocFields()"> 📦 Empty Bales</label>
+  <label><input type="checkbox" id="docSeals" onchange="toggleDocFields()"> 🔒 Seals</label>
+</div>
+<div id="docInvoiceField" style="display:none"><input id="invoice" placeholder="Invoice number e.g. INV 123"></div>
+<div id="docEmptyField" style="display:none"><input id="emptyBales" type="number" inputmode="numeric" step="1" placeholder="Empty Bales quantity"></div>
+<div id="docSealsField" style="display:none"><input id="seals" placeholder="Seal numbers e.g. S1234, S5678"></div>
+
+<label class="small"><b>Status:</b></label>
+<select id="status"><option value="unfinished">⏳ Unfinished - Still Loading</option><option value="done">✅ Done - Loaded</option></select>
+<button id="saveFormulaBtn" onclick="add()">+ SAVE FORMULA</button>
+<button id="cancelEditBtn" style="background:#eee;color:#333;display:none" onclick="cancelEdit()">Cancel Edit - Add as New Instead</button>
+</div></div>
 
 <script>
 /* ============================ Helpers ============================ */
@@ -114,6 +174,19 @@ const b64encode = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)))
 const b64decode = s => new TextDecoder().decode(Uint8Array.from(atob(s), c => c.charCodeAt(0)));
 function normalizeFormula(str){ return (str || '').toLowerCase().replace(/\s+/g, '').replace(/x/g, '*'); }
 function entryKey(d){ return normalizeFormula(d.formula || '') + '|' + (d.plate || '') + '|' + (d.date || ''); }
+
+function formatDate(d){
+  if(!d) return '';
+  try{
+    const dt = new Date(d + 'T00:00:00');
+    return dt.toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' });
+  }catch(e){ return d; }
+}
+function formatDateTime(date, time){
+  if(!date) return '';
+  const dStr = formatDate(date);
+  return time ? dStr + ' ' + time : dStr;
+}
 
 /* ============================ Connectivity ============================ */
 function isOnline(){ return navigator.onLine; }
@@ -138,7 +211,6 @@ let syncTimer;
 
 function openModal(id){
   document.getElementById(id).style.display = 'block';
-  if(id === 'addModal') previewCalc();
   if(id === 'dateModal') showDates(selectedDate || '');
 }
 function closeModal(id){ document.getElementById(id).style.display = 'none'; }
@@ -194,12 +266,16 @@ function scheduleSync(){
 }
 
 /* ============================ Types ============================ */
-function getSelectedTypes(){
+function getCheckedTypes(){
   const a = [];
   if(document.getElementById('type2kg').checked) a.push('2kg');
   if(document.getElementById('type1kg').checked) a.push('1kg');
   if(document.getElementById('type05kg').checked) a.push('0.5kg');
-  if(a.length === 0) a.push('2kg');
+  return a;
+}
+function getSelectedTypes(){
+  const a = getCheckedTypes();
+  if(a.length === 0) return '2kg';
   if(a.length === 3) return 'All';
   return a.join('+');
 }
@@ -223,130 +299,81 @@ function typeMatches(itemType, filter){
   if(itemType === 'All') return true;
   return itemType.split('+').map(s => s.trim()).includes(filter);
 }
-
-/* ============================ GitHub ============================ */
-async function loadFromGitHub(){
-  if(!isOnline()){ updateOfflineUI(); return; }
-  const s = getSettings();
-  if(!s.user || !s.token){ updateSyncStatus('Fill GitHub Sync - phone copy kept'); return; }
-  try{
-    const controller = new AbortController();
-    setTimeout(() => controller.abort(), 8000);
-    const res = await fetch(
-      `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
-      { headers: { Authorization: 'token ' + s.token }, signal: controller.signal }
-    );
-    if(res.status === 404){
-      fileSha = null;
-      updateSyncStatus('☁️ Ready — first save will create the file');
-      return;
-    }
-    if(!res.ok) throw new Error('GitHub ' + res.status);
-
-    const json = await res.json();
-    fileSha = json.sha;
-    const all = JSON.parse(b64decode(json.content.replace(/[\r\n]/g, '')));
-    const githubData = all.formulas || (Array.isArray(all) ? all : []);
-
-    // normalize both sides
-    data.forEach(d => {
-      if(!d.id) d.id = uid();
-      if(!d.updatedAt) d.updatedAt = 0;
-      if(!d.status) d.status = 'unfinished';
-    });
-    githubData.forEach(g => {
-      if(!g.id) g.id = uid();
-      if(!g.updatedAt) g.updatedAt = 0;
-      if(!g.status) g.status = 'unfinished';
-    });
-
-    // last-write-wins merge on (formula|plate|date)
-    const merged = [...data];
-    githubData.forEach(g => {
-      const k = entryKey(g);
-      const idx = merged.findIndex(d => entryKey(d) === k);
-      if(idx === -1) merged.push(g);
-      else if((g.updatedAt || 0) > (merged[idx].updatedAt || 0)){
-        merged[idx] = { ...merged[idx], ...g };
-      }
-    });
-    data = merged;
-    saveLocal();
-    updateSyncStatus('✅ Synced: ' + data.length + ' formulas');
-    show();
-  } catch(e){
-    updateSyncStatus('📴 GitHub sync failed - using phone copy (not deleted)');
-    show();
-  }
+function typeEq(a, b){
+  if(a === b) return true;
+  if(a === 'All' || b === 'All') return true;
+  return false;
 }
 
-async function syncToGitHub(){
-  if(!isOnline()){ updateOfflineUI(); return; }
-  const s = getSettings();
-  if(!s.user || !s.token) return;
-  try{
-    const controller = new AbortController();
-    setTimeout(() => controller.abort(), 10000);
+/* ============================ Type breakdown ("What is loading") ============================ */
+function renderTypeBreakdown(preset){
+  const box = document.getElementById('typeBreakdown');
+  const types = getCheckedTypes();
+  if(!types.length){ box.innerHTML = ''; return; }
 
-    const getRes = await fetch(
-      `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
-      { headers: { Authorization: 'token ' + s.token }, signal: controller.signal }
-    );
-    if(getRes.ok) fileSha = (await getRes.json()).sha;
-    else if(getRes.status === 404) fileSha = null;
-
-    const buildBody = () => {
-      const body = {
-        message: 'Update ' + new Date().toISOString(),
-        content: b64encode(JSON.stringify({ formulas: data }, null, 2))
-      };
-      if(fileSha) body.sha = fileSha;
-      return body;
-    };
-
-    let body = buildBody();
-    let res = await fetch(
-      `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
-      { method: 'PUT', headers: { Authorization: 'token ' + s.token, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: controller.signal }
-    );
-
-    // 409 conflict → pull-merge, then retry once
-    if(res.status === 409){
-      updateSyncStatus('⟳ Conflict — merging...');
-      await loadFromGitHub();
-      if(!fileSha) throw new Error('Conflict unresolved');
-      body = buildBody();
-      res = await fetch(
-        `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
-        { method: 'PUT', headers: { Authorization: 'token ' + s.token, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: controller.signal }
-      );
-    }
-
-    if(!res.ok) throw new Error('GitHub rejected ' + res.status);
-    fileSha = (await res.json()).content.sha;
-    updateSyncStatus('✅ Saved to GitHub + Phone');
-  } catch(e){
-    updateSyncStatus('📴 Saved on phone - GitHub will sync when online');
+  const existing = (preset && typeof preset === 'object') ? preset : getTypeBreakdownValues();
+  let html = '<div class="small" style="margin-top:6px"><b>What is loading - Bales per type:</b></div>';
+  types.forEach(t => {
+    const v = existing[t] != null ? existing[t] : '';
+    html += `<div class="breakdownRow">
+      <span>${esc(t)}</span>
+      <input type="number" inputmode="numeric" step="1" class="breakdownInput" data-type="${esc(t)}" placeholder="Bales for ${esc(t)}" value="${esc(v)}" oninput="updateBreakdownSum()">
+    </div>`;
+  });
+  html += '<div id="breakdownSum" class="breakdownSum"></div>';
+  box.innerHTML = html;
+  updateBreakdownSum();
+}
+function getTypeBreakdownValues(){
+  const vals = {};
+  document.querySelectorAll('.breakdownInput').forEach(inp => {
+    const v = inp.value.trim();
+    if(v) vals[inp.dataset.type] = v;
+  });
+  return vals;
+}
+function updateBreakdownSum(){
+  const el = document.getElementById('breakdownSum');
+  if(!el) return;
+  const vals = getTypeBreakdownValues();
+  if(!Object.keys(vals).length){ el.className = 'breakdownSum'; el.innerHTML = ''; return; }
+  const sum = Object.values(vals).reduce((s, v) => s + (parseFloat(v) || 0), 0);
+  const bales = parseFloat(document.getElementById('bales').value) || 0;
+  if(Math.abs(sum - bales) < 0.01){
+    el.className = 'breakdownSum ok';
+    el.innerHTML = '✅ Sum = ' + sum + ' — matches total bales';
+  } else {
+    el.className = 'breakdownSum warn';
+    el.innerHTML = '⚠️ Sum = ' + sum + ' (total bales = ' + bales + ')';
   }
+}
+function onTypeChange(){
+  renderTypeBreakdown();
+  updateAddFormulaDropdown();
+}
+function onBalesInput(){
+  previewCalc();
+  updateBreakdownSum();
+  updateAddFormulaDropdown();
+}
+
+/* ============================ Auto time / Docs ============================ */
+function autoFillTime(){
+  const date = document.getElementById('date').value;
+  const timeEl = document.getElementById('time');
+  if(!date){ timeEl.value = ''; return; }
+  if(!timeEl.value){
+    const now = new Date();
+    timeEl.value = String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+  }
+}
+function toggleDocFields(){
+  document.getElementById('docInvoiceField').style.display = document.getElementById('docInvoice').checked ? 'block' : 'none';
+  document.getElementById('docEmptyField').style.display = document.getElementById('docEmpty').checked ? 'block' : 'none';
+  document.getElementById('docSealsField').style.display = document.getElementById('docSeals').checked ? 'block' : 'none';
 }
 
 /* ============================ Formula math ============================ */
-function formatDate(d){
-  if(!d) return '';
-  try{
-    const dt = new Date(d + 'T00:00:00');
-    return dt.toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' });
-  } catch(e){ return d; }
-}
-
-/**
- * Sum bales from a formula string.
- * Rules:
- *  - Each line is an arithmetic expression of bale counts.
- *  - If the last line starts with "=" or "TOTAL", it is a declared total
- *    that MUST equal the sum of the other lines (else returns null).
- *  - Single-line formulas sum normally.
- */
 function calcFormulaTotal(f){
   if(!f) return null;
   const lines = f.split('\n').map(l => l.trim()).filter(Boolean);
@@ -354,7 +381,6 @@ function calcFormulaTotal(f){
   const lastLine = lines[lines.length - 1];
   const isSubtotal = /^(=|total\b)/i.test(lastLine);
   const body = isSubtotal ? lines.slice(0, -1) : lines;
-
   let total = 0, valid = 0;
   for(const line of body){
     const expr = line.split('=')[0].toLowerCase().replace(/x/g, '*').replace(/[^0-9+\-*/().]/g, '');
@@ -362,10 +388,9 @@ function calcFormulaTotal(f){
     try{
       const v = Function('"use strict"; return (' + expr + ')')();
       if(Number.isFinite(v)){ total += v; valid++; }
-    } catch(e){ return null; }
+    }catch(e){ return null; }
   }
   if(!valid) return null;
-
   if(isSubtotal){
     const declared = parseFloat(lastLine.replace(/[^0-9.]/g, ''));
     if(!isNaN(declared) && Math.abs(declared - total) < 0.01) return declared;
@@ -373,7 +398,6 @@ function calcFormulaTotal(f){
   }
   return total;
 }
-
 function previewCalc(){
   const b = document.getElementById('bales').value;
   const f = document.getElementById('formula').value;
@@ -395,34 +419,35 @@ function updateAddFormulaDropdown(){
   const bales = document.getElementById('bales').value.trim();
   const sel = document.getElementById('savedFormulaSelect');
   const hint = document.getElementById('savedFormulaHint');
+  const selType = getSelectedTypes();
   if(!bales){
     sel.innerHTML = '<option value="">-- First enter Number of Bales --</option>';
-    hint.innerText = 'Enter bales to see saved formulas';
+    hint.innerText = 'Enter bales + pick type to see saved formulas';
     return;
   }
+  const matching = data.filter(d => d.bales == bales && typeEq(d.type, selType));
   const seen = new Map();
-  data.filter(d => d.bales == bales).forEach(d => {
+  matching.forEach(d => {
     const k = normalizeFormula(d.formula) + '|' + d.type;
     if(!seen.has(k)) seen.set(k, d);
   });
   const uniques = [...seen.values()];
   if(!uniques.length){
-    sel.innerHTML = '<option value="__new__">➕ + Add New Formula for ' + esc(bales) + ' bales</option>';
-    hint.innerText = 'No saved formula - type new one';
+    sel.innerHTML = '<option value="__new__">➕ + Add New Formula for ' + esc(bales) + ' bales (' + esc(selType) + ')</option>';
+    hint.innerText = 'No saved formula for ' + bales + ' bales + ' + selType + ' — type a new one';
     return;
   }
   sel.innerHTML =
-    '<option value="">-- Pick saved formula for ' + esc(bales) + ' bales (' + uniques.length + ' unique) --</option>' +
-    uniques.map(d => `<option value="${esc(d.id)}">${esc(d.title)} | ${esc(d.type)} | ${esc(d.formula)}</option>`).join('') +
+    '<option value="">-- Pick saved formula (' + uniques.length + ' matching ' + esc(selType) + ') --</option>' +
+    uniques.map(d => `<option value="${esc(d.id)}">${esc(d.type)} | ${esc(d.formula)}</option>`).join('') +
     '<option value="__new__">➕ + Add New Formula Instead</option>';
-  hint.innerText = 'Found ' + uniques.length + ' unique - pick one or add new';
+  hint.innerText = 'Found ' + uniques.length + ' matching ' + selType + ' — pick one or add new';
 }
 function pickSavedFormula(){
   const sel = document.getElementById('savedFormulaSelect');
   if(sel.value === '__new__'){
-    document.getElementById('title').value = '';
     document.getElementById('formula').value = '';
-    document.getElementById('title').focus();
+    document.getElementById('formula').focus();
     sel.value = '';
     previewCalc();
     return;
@@ -432,9 +457,88 @@ function pickSavedFormula(){
     if(i < 0) return;
     const found = data[i];
     document.getElementById('formula').value = found.formula;
-    document.getElementById('title').value = found.title;
     setTypes(found.type || '2kg');
+    renderTypeBreakdown(found.typeBreakdown || null);
     previewCalc();
+  }
+}
+
+/* ============================ GitHub ============================ */
+async function loadFromGitHub(){
+  if(!isOnline()){ updateOfflineUI(); return; }
+  const s = getSettings();
+  if(!s.user || !s.token){ updateSyncStatus('Fill GitHub Sync - phone copy kept'); return; }
+  try{
+    const controller = new AbortController();
+    setTimeout(() => controller.abort(), 8000);
+    const res = await fetch(
+      `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
+      { headers: { Authorization: 'token ' + s.token }, signal: controller.signal }
+    );
+    if(res.status === 404){
+      fileSha = null;
+      updateSyncStatus('☁️ Ready — first save will create the file');
+      return;
+    }
+    if(!res.ok) throw new Error('GitHub ' + res.status);
+    const json = await res.json();
+    fileSha = json.sha;
+    const all = JSON.parse(b64decode(json.content.replace(/[\r\n]/g, '')));
+    const githubData = all.formulas || (Array.isArray(all) ? all : []);
+    data.forEach(d => { if(!d.id) d.id = uid(); if(!d.updatedAt) d.updatedAt = 0; if(!d.status) d.status = 'unfinished'; });
+    githubData.forEach(g => { if(!g.id) g.id = uid(); if(!g.updatedAt) g.updatedAt = 0; if(!g.status) g.status = 'unfinished'; });
+    const merged = [...data];
+    githubData.forEach(g => {
+      const k = entryKey(g);
+      const idx = merged.findIndex(d => entryKey(d) === k);
+      if(idx === -1) merged.push(g);
+      else if((g.updatedAt || 0) > (merged[idx].updatedAt || 0)) merged[idx] = { ...merged[idx], ...g };
+    });
+    data = merged;
+    saveLocal();
+    updateSyncStatus('✅ Synced: ' + data.length + ' formulas');
+    show();
+  } catch(e){
+    updateSyncStatus('📴 GitHub sync failed - using phone copy (not deleted)');
+    show();
+  }
+}
+async function syncToGitHub(){
+  if(!isOnline()){ updateOfflineUI(); return; }
+  const s = getSettings();
+  if(!s.user || !s.token) return;
+  try{
+    const controller = new AbortController();
+    setTimeout(() => controller.abort(), 10000);
+    const getRes = await fetch(
+      `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
+      { headers: { Authorization: 'token ' + s.token }, signal: controller.signal }
+    );
+    if(getRes.ok) fileSha = (await getRes.json()).sha;
+    else if(getRes.status === 404) fileSha = null;
+    const buildBody = () => {
+      const body = { message: 'Update ' + new Date().toISOString(), content: b64encode(JSON.stringify({ formulas: data }, null, 2)) };
+      if(fileSha) body.sha = fileSha;
+      return body;
+    };
+    let res = await fetch(
+      `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
+      { method: 'PUT', headers: { Authorization: 'token ' + s.token, 'Content-Type': 'application/json' }, body: JSON.stringify(buildBody()), signal: controller.signal }
+    );
+    if(res.status === 409){
+      updateSyncStatus('⟳ Conflict — merging...');
+      await loadFromGitHub();
+      if(!fileSha) throw new Error('Conflict unresolved');
+      res = await fetch(
+        `https://api.github.com/repos/${s.user}/${s.repo}/contents/formulas.json`,
+        { method: 'PUT', headers: { Authorization: 'token ' + s.token, 'Content-Type': 'application/json' }, body: JSON.stringify(buildBody()), signal: controller.signal }
+      );
+    }
+    if(!res.ok) throw new Error('GitHub rejected ' + res.status);
+    fileSha = (await res.json()).content.sha;
+    updateSyncStatus('✅ Saved to GitHub + Phone');
+  } catch(e){
+    updateSyncStatus('📴 Saved on phone - GitHub will sync when online');
   }
 }
 
@@ -464,6 +568,24 @@ function groupFormulas(list){
   return groups;
 }
 
+function extraInfoHtml(d){
+  let out = '';
+  if(d.typeBreakdown && typeof d.typeBreakdown === 'object'){
+    const parts = Object.entries(d.typeBreakdown).filter(([k,v]) => v).map(([k,v]) => `<span class="breakdownChip">${esc(k)}: ${esc(v)}</span>`);
+    if(parts.length) out += '<div style="margin:4px 0"><b class="small">📊 What is loading:</b> ' + parts.join(' ') + '</div>';
+  }
+  if(d.loadingNotes){
+    out += '<div class="notesBox">📝 ' + esc(d.loadingNotes) + '</div>';
+  }
+  const docChips = [];
+  if(d.docInvoice) docChips.push(`<span class="docChip">📄 ${esc(d.invoice || 'Invoice')}</span>`);
+  if(d.docEmpty) docChips.push(`<span class="docChip">📦 Empty: ${esc(d.emptyBales || '-')}</span>`);
+  if(d.docSeals) docChips.push(`<span class="docChip">🔒 ${esc(d.seals || 'Seals')}</span>`);
+  if(docChips.length) out += '<div style="margin:4px 0">' + docChips.join(' ') + '</div>';
+  if(d.loaders) out += '<div class="small">👷 Loaders: ' + esc(d.loaders) + '</div>';
+  return out;
+}
+
 function groupedCard(g){
   const d = g.sample;
   const count = g.items.length;
@@ -480,9 +602,7 @@ function groupedCard(g){
   if(isOpen){
     detailsHtml = g.items.map(item => {
       const st = item.status || 'unfinished';
-      const badge = st === 'unfinished'
-        ? '<span class="unfinishedBadge">⏳ Unfinished</span>'
-        : '<span class="doneBadge">✅ Done</span>';
+      const badge = st === 'unfinished' ? '<span class="unfinishedBadge">⏳ Unfinished</span>' : '<span class="doneBadge">✅ Done</span>';
       const markBtn = st === 'unfinished'
         ? `<button class="doneBtn" style="padding:8px" onclick="markDone('${esc(item.id)}')">✅ Mark Done</button>`
         : `<button class="undoBtn" style="padding:8px" onclick="markUnfinished('${esc(item.id)}')">↩️ Mark Unfinished</button>`;
@@ -490,8 +610,8 @@ function groupedCard(g){
         <b>${esc(item.plate) || '-'}</b>
         ${item.dateDisplay ? '📅 ' + esc(item.dateDisplay) : ''}
         ${item.bay ? '• Bay: ' + esc(item.bay) : ''}
-        ${item.invoice ? '• ' + esc(item.invoice) : ''}
-        ${badge}<br>
+        ${badge}
+        ${extraInfoHtml(item)}
         <div class="row">${markBtn}
           <button class="editBtn" style="padding:8px" onclick="editFormula('${esc(item.id)}')">✏️ Edit</button>
           <button class="del" style="padding:8px" onclick="delFormula('${esc(item.id)}')">Delete</button>
@@ -502,8 +622,8 @@ function groupedCard(g){
 
   return `<div class="card ${cardClass}">
     <div class="bales">${esc(d.bales)} BALES - ${esc(d.type)}</div>
-    <b>${esc(d.title)}</b>
-    <p style="white-space:pre-wrap">${esc(d.formula)}</p>
+    <p style="white-space:pre-wrap;margin:4px 0"><b>${esc(d.formula)}</b></p>
+    ${extraInfoHtml(d)}
     ${statusLine} <span class="small">Used on ${count} car(s)</span>
     <div style="margin:8px 0">${platesHtml}</div>
     ${detailsHtml}
@@ -540,43 +660,39 @@ function markGroupDone(key){
   if(!g) return;
   const now = Date.now();
   g.items.forEach(item => {
-    if((item.status || 'unfinished') === 'unfinished'){
-      item.status = 'done';
-      item.updatedAt = now;
-    }
+    if((item.status || 'unfinished') === 'unfinished'){ item.status = 'done'; item.updatedAt = now; }
   });
   saveLocal(); show(); scheduleSync();
 }
 function delFormula(id){
   const i = findById(id);
   if(i < 0) return;
-  if(confirm('Delete this entry?')){
-    data.splice(i, 1);
-    saveLocal(); show(); scheduleSync();
-  }
+  if(confirm('Delete this entry?')){ data.splice(i, 1); saveLocal(); show(); scheduleSync(); }
 }
 
 /* ============================ Add / Edit ============================ */
-function openAddFormula(){
+function resetAddForm(){
   editingId = null;
   document.getElementById('addModalTitle').innerText = '➕ Add New Formula';
   document.getElementById('editingBanner').style.display = 'none';
   document.getElementById('saveFormulaBtn').innerText = '+ SAVE FORMULA';
   document.getElementById('cancelEditBtn').style.display = 'none';
-  document.getElementById('bales').value = '';
-  document.getElementById('title').value = '';
-  document.getElementById('formula').value = '';
-  document.getElementById('plate').value = '';
-  document.getElementById('bay').value = '';
-  document.getElementById('invoice').value = '';
-  document.getElementById('date').value = '';
+  ['bales','formula','plate','bay','loaders','date','time','loadingNotes','invoice','emptyBales','seals'].forEach(id => {
+    const el = document.getElementById(id);
+    if(el) el.value = '';
+  });
+  document.getElementById('docInvoice').checked = false;
+  document.getElementById('docEmpty').checked = false;
+  document.getElementById('docSeals').checked = false;
+  toggleDocFields();
   setTypes('2kg');
+  renderTypeBreakdown();
   document.getElementById('status').value = 'unfinished';
   document.getElementById('calcPreview').innerHTML = 'Enter bales + formula to check if it adds up';
   document.getElementById('calcPreview').className = 'calcPreview';
   updateAddFormulaDropdown();
-  openModal('addModal');
 }
+function openAddFormula(){ resetAddForm(); openModal('addModal'); }
 
 function editFormula(id){
   const i = findById(id);
@@ -586,51 +702,54 @@ function editFormula(id){
   closeModal('savedModal'); closeModal('dateModal');
   document.getElementById('addModalTitle').innerText = '✏️ Edit Formula';
   document.getElementById('editingBanner').style.display = 'block';
-  document.getElementById('editingBanner').innerText = '✏️ Editing: ' + d.title + ' - ' + d.bales + ' Bales - ' + (d.plate || '');
+  document.getElementById('editingBanner').innerText = '✏️ Editing: ' + d.bales + ' Bales - ' + (d.plate || '');
   document.getElementById('saveFormulaBtn').innerText = '💾 UPDATE FORMULA';
   document.getElementById('cancelEditBtn').style.display = 'block';
   document.getElementById('bales').value = d.bales;
-  setTypes(d.type || '2kg');
-  document.getElementById('title').value = d.title;
   document.getElementById('formula').value = d.formula;
   document.getElementById('plate').value = d.plate || '';
-  document.getElementById('date').value = d.date || '';
   document.getElementById('bay').value = d.bay || '';
-  document.getElementById('invoice').value = d.invoice || '';
+  document.getElementById('loaders').value = d.loaders || '';
+  document.getElementById('date').value = d.date || '';
+  document.getElementById('time').value = d.time || '';
+  document.getElementById('loadingNotes').value = d.loadingNotes || '';
   document.getElementById('status').value = d.status || 'unfinished';
+  document.getElementById('docInvoice').checked = !!d.docInvoice;
+  document.getElementById('docEmpty').checked = !!d.docEmpty;
+  document.getElementById('docSeals').checked = !!d.docSeals;
+  document.getElementById('invoice').value = d.invoice || '';
+  document.getElementById('emptyBales').value = d.emptyBales || '';
+  document.getElementById('seals').value = d.seals || '';
+  toggleDocFields();
+  setTypes(d.type || '2kg');
+  renderTypeBreakdown(d.typeBreakdown || null);
   updateAddFormulaDropdown();
   openModal('addModal');
   previewCalc();
 }
-
-function cancelEdit(){
-  editingId = null;
-  document.getElementById('addModalTitle').innerText = '➕ Add New Formula';
-  document.getElementById('editingBanner').style.display = 'none';
-  document.getElementById('saveFormulaBtn').innerText = '+ SAVE FORMULA';
-  document.getElementById('cancelEditBtn').style.display = 'none';
-  document.getElementById('bales').value = '';
-  document.getElementById('title').value = '';
-  document.getElementById('formula').value = '';
-  document.getElementById('plate').value = '';
-  document.getElementById('bay').value = '';
-  document.getElementById('invoice').value = '';
-  document.getElementById('date').value = '';
-  closeModal('addModal');
-}
+function cancelEdit(){ resetAddForm(); closeModal('addModal'); }
 
 function add(){
   const b = document.getElementById('bales').value.trim();
   const ty = getSelectedTypes();
-  const t = document.getElementById('title').value.trim();
   const f = document.getElementById('formula').value.trim();
   const plate = document.getElementById('plate').value.trim();
   const date = document.getElementById('date').value;
+  const time = document.getElementById('time').value;
   const bay = document.getElementById('bay').value.trim();
-  const invoice = document.getElementById('invoice').value.trim();
+  const loaders = document.getElementById('loaders').value.trim();
   const status = document.getElementById('status').value;
+  const loadingNotes = document.getElementById('loadingNotes').value.trim();
+  const typeBreakdown = getTypeBreakdownValues();
 
-  if(!b || !t || !f){ alert('Fill Bales, Title and Formula'); return; }
+  const docInvoice = document.getElementById('docInvoice').checked;
+  const docEmpty = document.getElementById('docEmpty').checked;
+  const docSeals = document.getElementById('docSeals').checked;
+  const invoice = docInvoice ? document.getElementById('invoice').value.trim() : '';
+  const emptyBales = docEmpty ? document.getElementById('emptyBales').value.trim() : '';
+  const seals = docSeals ? document.getElementById('seals').value.trim() : '';
+
+  if(!b || !f){ alert('Fill Bales and Formula'); return; }
   if(!plate){ alert('Enter Number Plate'); return; }
 
   const total = calcFormulaTotal(f);
@@ -640,7 +759,6 @@ function add(){
     return;
   }
 
-  // duplicate check: same formula + plate + date (ignoring the entry being edited)
   const dup = data.findIndex(d =>
     d.id !== editingId &&
     normalizeFormula(d.formula) === normalizeFormula(f) &&
@@ -650,9 +768,15 @@ function add(){
   if(dup !== -1){ alert('⚠️ Already saved for this plate + date!'); return; }
 
   const fields = {
-    bales: b, type: ty, title: t, formula: f, plate: plate,
-    date: date || '', dateDisplay: date ? formatDate(date) : '',
-    bay: bay || '', invoice: invoice, status: status
+    bales: b, type: ty, formula: f, plate: plate,
+    date: date || '', time: time || '',
+    dateDisplay: date ? formatDateTime(date, time) : '',
+    bay: bay || '', loaders: loaders || '',
+    loadingNotes: loadingNotes || '',
+    typeBreakdown: Object.keys(typeBreakdown).length ? typeBreakdown : null,
+    docInvoice, docEmpty, docSeals,
+    invoice, emptyBales, seals,
+    status: status
   };
 
   if(editingId){
@@ -664,18 +788,7 @@ function add(){
   }
 
   saveLocal(); show(); scheduleSync();
-
-  document.getElementById('bales').value = '';
-  document.getElementById('title').value = '';
-  document.getElementById('formula').value = '';
-  document.getElementById('plate').value = '';
-  document.getElementById('bay').value = '';
-  document.getElementById('invoice').value = '';
-  document.getElementById('date').value = '';
-  document.getElementById('addModalTitle').innerText = '➕ Add New Formula';
-  document.getElementById('editingBanner').style.display = 'none';
-  document.getElementById('saveFormulaBtn').innerText = '+ SAVE FORMULA';
-  document.getElementById('cancelEditBtn').style.display = 'none';
+  resetAddForm();
   closeModal('addModal');
 }
 
@@ -726,10 +839,10 @@ function showDates(filterDate){
           <div style="display:flex;justify-content:space-between;align-items:center">
             <span class="bales">#${n+1} - ${esc(item.bales)} BALES - ${esc(item.type)}</span> ${badge}
           </div>
-          <b>${esc(item.title)}</b>
-          <p style="white-space:pre-wrap;margin:6px 0">${esc(item.formula)}</p>
+          <p style="white-space:pre-wrap;margin:4px 0"><b>${esc(item.formula)}</b></p>
+          ${extraInfoHtml(item)}
           <div style="margin:6px 0"><span class="plate">${esc(item.plate) || '-'}</span></div>
-          <div class="small">${item.dateDisplay ? '📅 ' + esc(item.dateDisplay) : ''} ${item.bay ? '• Bay: ' + esc(item.bay) : ''} ${item.invoice ? '• ' + esc(item.invoice) : ''}</div>
+          <div class="small">${item.dateDisplay ? '📅 ' + esc(item.dateDisplay) : ''} ${item.bay ? '• Bay: ' + esc(item.bay) : ''}</div>
           <div class="row">${markBtn}<button class="editBtn" style="padding:8px" onclick="editFormula('${esc(item.id)}')">✏️ Edit</button><button class="del" style="padding:8px" onclick="delFormula('${esc(item.id)}')">Delete</button></div>
         </div>`;
       });
@@ -765,7 +878,7 @@ function show(){
   if(q || qt || st){
     document.getElementById('searchResultsCard').style.display = 'block';
     const matchedF = data.filter(d => {
-      const mq = !q || d.bales == q || d.title.toLowerCase().includes(q) || d.formula.toLowerCase().includes(q) || (d.plate || '').toLowerCase().includes(q) || (d.bay || '').toLowerCase().includes(q) || (d.dateDisplay || '').toLowerCase().includes(q) || (d.date || '').includes(q);
+      const mq = !q || d.bales == q || (d.formula || '').toLowerCase().includes(q) || (d.plate || '').toLowerCase().includes(q) || (d.bay || '').toLowerCase().includes(q) || (d.loaders || '').toLowerCase().includes(q) || (d.loadingNotes || '').toLowerCase().includes(q) || (d.dateDisplay || '').toLowerCase().includes(q) || (d.date || '').includes(q);
       const mt = typeMatches(d.type, qt);
       const ms = !st || (d.status || 'unfinished') === st;
       return mq && mt && ms;
@@ -792,7 +905,6 @@ function exportJSON(){
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
-
 function importJSON(input){
   const file = input.files[0];
   if(!file) return;
@@ -801,27 +913,19 @@ function importJSON(input){
     try{
       const parsed = JSON.parse(e.target.result);
       const incoming = parsed.formulas || (Array.isArray(parsed) ? parsed : []);
-      incoming.forEach(g => {
-        if(!g.id) g.id = uid();
-        if(!g.updatedAt) g.updatedAt = 0;
-        if(!g.status) g.status = 'unfinished';
-      });
+      incoming.forEach(g => { if(!g.id) g.id = uid(); if(!g.updatedAt) g.updatedAt = 0; if(!g.status) g.status = 'unfinished'; });
       let added = 0, updated = 0;
       const merged = [...data];
       incoming.forEach(g => {
         const k = entryKey(g);
         const idx = merged.findIndex(d => entryKey(d) === k);
         if(idx === -1){ merged.push(g); added++; }
-        else if((g.updatedAt || 0) > (merged[idx].updatedAt || 0)){
-          merged[idx] = { ...merged[idx], ...g }; updated++;
-        }
+        else if((g.updatedAt || 0) > (merged[idx].updatedAt || 0)){ merged[idx] = { ...merged[idx], ...g }; updated++; }
       });
       data = merged;
       saveLocal(); show(); scheduleSync();
       alert(`Imported: ${added} added, ${updated} updated (${incoming.length} total in file)`);
-    } catch(err){
-      alert('Invalid JSON file: ' + err.message);
-    }
+    } catch(err){ alert('Invalid JSON file: ' + err.message); }
     input.value = '';
   };
   reader.readAsText(file);
@@ -851,12 +955,12 @@ if(local && local.formulas){
   data = local;
 } else {
   data = [{
-    bales: "1220", type: "All", title: "Ajab HBF", formula: "40+45*4+50*20",
+    bales: "1220", type: "All", formula: "40+45*4+50*20",
     plate: "KDQ 076M", date: "", dateDisplay: "", bay: "", invoice: "INV 123", status: "unfinished"
   }];
 }
 
-// migration: guarantee id, updatedAt, status on every entry
+// migration: ensure id, updatedAt, status
 data.forEach(d => {
   if(!d.id) d.id = uid();
   if(!d.updatedAt) d.updatedAt = 0;
