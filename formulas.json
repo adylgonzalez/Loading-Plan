@@ -1,6 +1,30 @@
 {
   "formulas": [
     {
+      "bales": "1230",
+      "type": "2kg",
+      "title": "A 1150 ASR 80",
+      "formula": "40*4+52*10+51*10+40",
+      "plate": "KCU 840Z",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "5",
+      "invoice": "Chebukati Anthony",
+      "status": "unfinished"
+    },
+    {
+      "bales": "1140",
+      "type": "1kg+0.5kg",
+      "title": "Ajab 1kg 500 0.5 1280",
+      "formula": "75*10+65*5+45+20",
+      "plate": "KCS 057Y",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "5",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "1200",
       "type": "2kg",
       "title": ".",
