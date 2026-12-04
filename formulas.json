@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "470",
+      "type": "2kg+1kg",
+      "title": ".",
+      "formula": "43*10+40",
+      "plate": "KCF 951C",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "5",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "960",
       "type": "2kg",
       "title": "Bulkstream",
