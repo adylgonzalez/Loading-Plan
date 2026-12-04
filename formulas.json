@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1230",
+      "type": "2kg+0.5kg",
+      "title": "Flat",
+      "formula": "56*20+55*2",
+      "plate": "KDH 547N",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "3",
+      "invoice": "Umar Mcmilan",
+      "status": "unfinished"
+    },
+    {
       "bales": "1220",
       "type": "2kg+0.5kg",
       "title": "Terrius",
