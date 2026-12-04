@@ -11,6 +11,7 @@ body{font-family:Arial;padding:0;background:#f2f2f2;margin:0}
 .top{background:#0b6e4f;color:white;padding:14px 12px;text-align:center;position:sticky;top:0;z-index:10}
 .top h2{margin:0;font-size:24px;letter-spacing:1px}
 .top p{margin:4px 0 10px;font-size:13px;opacity:0.9}
+.top p.countRule{margin:0 0 10px;font-size:12px;background:rgba(255,255,255,0.15);padding:4px 8px;border-radius:6px;display:inline-block}
 .topBtns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
 .topBtns button{width:auto;padding:10px 12px;font-size:12px;border-radius:20px}
 .btnSaved{background:white;color:#0b6e4f}.btnSync{background:#1a5276}.btnAdd{background:#333;color:white}.btnDate{background:#ff9800;color:white}.btnUnfinished{background:#c0392b;color:white}
@@ -70,6 +71,7 @@ button{background:#0b6e4f;color:white;border:none;font-weight:bold;cursor:pointe
 <div class="top">
 <h2>📦 LOADING PLANS</h2>
 <p>2kg = 12 bags | 1kg = 24 bags | 0.5kg = 24 bags</p>
+<p class="countRule">⚠️ 0.5kg bags count as HALF toward total bales — e.g. 200 × 0.5kg = 100</p>
 <div class="topBtns">
 <button class="btnAdd" onclick="openAddFormula()">➕ Add Formula</button>
 <button class="btnSaved" onclick="openModal('savedModal')">📋 Saved Formulas</button>
@@ -117,7 +119,7 @@ button{background:#0b6e4f;color:white;border:none;font-weight:bold;cursor:pointe
 <div id="editingBanner" class="editingBanner" style="display:none">✏️ Editing</div>
 
 <div class="sectionLabel">1. Total Bales</div>
-<input id="bales" type="number" inputmode="numeric" step="1" placeholder="Total Bales e.g. 1220" oninput="onBalesInput()">
+<input id="bales" type="number" inputmode="numeric" step="1" placeholder="Total Bales e.g. 1400" oninput="onBalesInput()">
 
 <div class="sectionLabel">2. Type - Tick What Is Loading</div>
 <div class="checkRow">
@@ -133,7 +135,7 @@ button{background:#0b6e4f;color:white;border:none;font-weight:bold;cursor:pointe
 <div id="savedFormulaHint" class="small">Enter bales and tick type to see saved formulas</div>
 
 <div class="sectionLabel">4. Formula Details</div>
-<textarea id="formula" rows="4" placeholder="Write formula e.g. 40+45*4+50*20" oninput="previewCalc()"></textarea>
+<textarea id="formula" rows="4" placeholder="Write formula e.g. 1200+400/2" oninput="previewCalc()"></textarea>
 <div id="calcPreview" class="calcPreview">Enter bales + formula to check if it adds up</div>
 
 <div class="sectionLabel">5. Car / Loading Details</div>
@@ -305,6 +307,13 @@ function typeEq(a, b){
   return false;
 }
 
+/* ============================ 0.5kg weighting ============================ */
+// 2kg and 1kg bales count as-is. 0.5kg bales count as HALF toward total bales.
+function countedValue(type, physicalCount){
+  const n = parseFloat(physicalCount) || 0;
+  return type === '0.5kg' ? n / 2 : n;
+}
+
 /* ============================ Type breakdown ("What is loading") ============================ */
 function renderTypeBreakdown(preset){
   const box = document.getElementById('typeBreakdown');
@@ -312,18 +321,21 @@ function renderTypeBreakdown(preset){
   if(!types.length){ box.innerHTML = ''; return; }
 
   const existing = (preset && typeof preset === 'object') ? preset : getTypeBreakdownValues();
-  let html = '<div class="small" style="margin-top:6px"><b>What is loading - Bales per type:</b></div>';
+  let html = '<div class="small" style="margin-top:6px"><b>What is loading — physical bags per type:</b> <span style="color:#0b6e4f">(0.5kg counts as half)</span></div>';
   types.forEach(t => {
     const v = existing[t] != null ? existing[t] : '';
+    const ph = t === '0.5kg' ? 'Physical bags of 0.5kg (halved)' : 'Physical bags of ' + t;
     html += `<div class="breakdownRow">
       <span>${esc(t)}</span>
-      <input type="number" inputmode="numeric" step="1" class="breakdownInput" data-type="${esc(t)}" placeholder="Bales for ${esc(t)}" value="${esc(v)}" oninput="updateBreakdownSum()">
+      <input type="number" inputmode="numeric" step="1" class="breakdownInput" data-type="${esc(t)}" placeholder="${esc(ph)}" value="${esc(v)}" oninput="updateBreakdownSum()">
     </div>`;
   });
   html += '<div id="breakdownSum" class="breakdownSum"></div>';
+  html += '<button style="background:#1a5276;padding:8px;font-size:13px;margin-top:6px" onclick="buildFormulaFromBreakdown()">🔄 Build formula from breakdown</button>';
   box.innerHTML = html;
   updateBreakdownSum();
 }
+
 function getTypeBreakdownValues(){
   const vals = {};
   document.querySelectorAll('.breakdownInput').forEach(inp => {
@@ -332,21 +344,55 @@ function getTypeBreakdownValues(){
   });
   return vals;
 }
+
 function updateBreakdownSum(){
   const el = document.getElementById('breakdownSum');
   if(!el) return;
   const vals = getTypeBreakdownValues();
   if(!Object.keys(vals).length){ el.className = 'breakdownSum'; el.innerHTML = ''; return; }
-  const sum = Object.values(vals).reduce((s, v) => s + (parseFloat(v) || 0), 0);
+
+  let countedSum = 0;
+  const eqParts = [];
+  Object.entries(vals).forEach(([type, v]) => {
+    const n = parseFloat(v) || 0;
+    if(type === '0.5kg'){
+      const c = n / 2;
+      countedSum += c;
+      eqParts.push(`${n}×0.5=${c}`);
+    } else {
+      countedSum += n;
+      eqParts.push(String(n));
+    }
+  });
+
   const bales = parseFloat(document.getElementById('bales').value) || 0;
-  if(Math.abs(sum - bales) < 0.01){
+  const eqn = eqParts.join(' + ');
+  const hint = `<span style="font-weight:normal;font-size:12px;display:block;margin-top:2px">${eqn} = ${countedSum}</span>`;
+  if(Math.abs(countedSum - bales) < 0.01){
     el.className = 'breakdownSum ok';
-    el.innerHTML = '✅ Sum = ' + sum + ' — matches total bales';
+    el.innerHTML = '✅ Counted = ' + countedSum + ' — matches total bales' + hint;
   } else {
     el.className = 'breakdownSum warn';
-    el.innerHTML = '⚠️ Sum = ' + sum + ' (total bales = ' + bales + ')';
+    el.innerHTML = '⚠️ Counted = ' + countedSum + ' vs total bales = ' + bales + hint;
   }
 }
+
+function buildFormulaFromBreakdown(){
+  const vals = getTypeBreakdownValues();
+  const keys = Object.keys(vals);
+  if(!keys.length){ alert('Enter physical bags per type first'); return; }
+  const parts = [];
+  keys.forEach(type => {
+    const n = parseFloat(vals[type]) || 0;
+    if(!n) return;
+    if(type === '0.5kg') parts.push(`${n}/2`);
+    else parts.push(String(n));
+  });
+  if(!parts.length){ alert('Enter physical bags per type first'); return; }
+  document.getElementById('formula').value = parts.join('+');
+  previewCalc();
+}
+
 function onTypeChange(){
   renderTypeBreakdown();
   updateAddFormulaDropdown();
@@ -404,7 +450,7 @@ function previewCalc(){
   const box = document.getElementById('calcPreview');
   if(!b || !f){ box.innerHTML = 'Enter bales + formula to check if it adds up'; box.className = 'calcPreview'; return; }
   const total = calcFormulaTotal(f);
-  if(total === null){ box.innerHTML = 'Could not calculate - use numbers like 40+45*4+50*20'; box.className = 'calcPreview bad'; return; }
+  if(total === null){ box.innerHTML = 'Could not calculate - use numbers like 1200+400/2 or 40+45*4+50*20'; box.className = 'calcPreview bad'; return; }
   if(Math.abs(total - parseFloat(b)) < 0.01){
     box.innerHTML = '✅ Formula = ' + total + ' | Total Bales = ' + b + ' - MATCHES';
     box.className = 'calcPreview';
@@ -571,7 +617,14 @@ function groupFormulas(list){
 function extraInfoHtml(d){
   let out = '';
   if(d.typeBreakdown && typeof d.typeBreakdown === 'object'){
-    const parts = Object.entries(d.typeBreakdown).filter(([k,v]) => v).map(([k,v]) => `<span class="breakdownChip">${esc(k)}: ${esc(v)}</span>`);
+    const parts = Object.entries(d.typeBreakdown).filter(([k,v]) => v).map(([k,v]) => {
+      const n = parseFloat(v) || 0;
+      if(k === '0.5kg'){
+        const c = n / 2;
+        return `<span class="breakdownChip">0.5kg: ${esc(v)} (→ ${c})</span>`;
+      }
+      return `<span class="breakdownChip">${esc(k)}: ${esc(v)}</span>`;
+    });
     if(parts.length) out += '<div style="margin:4px 0"><b class="small">📊 What is loading:</b> ' + parts.join(' ') + '</div>';
   }
   if(d.loadingNotes){
@@ -955,7 +1008,7 @@ if(local && local.formulas){
   data = local;
 } else {
   data = [{
-    bales: "1220", type: "All", formula: "40+45*4+50*20",
+    bales: "1400", type: "2kg+0.5kg", formula: "1200+400/2",
     plate: "KDQ 076M", date: "", dateDisplay: "", bay: "", invoice: "INV 123", status: "unfinished"
   }];
 }
