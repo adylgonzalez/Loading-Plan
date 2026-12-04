@@ -5,6 +5,18 @@
       "type": "2kg",
       "title": "Bulkstream",
       "formula": "80*12",
+      "plate": "KCG 509K",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "4",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
+      "bales": "960",
+      "type": "2kg",
+      "title": "Bulkstream",
+      "formula": "80*12",
       "plate": "KBR 134D",
       "date": "2026-12-04",
       "dateDisplay": "4 Dec 2026",
