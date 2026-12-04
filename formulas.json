@@ -877,7 +877,19 @@
       "invoice": "",
       "status": "done",
       "id": "mx9c92hslknig",
-      "updatedAt": 0
+      "updatedAt": 1796411750280,
+      "time": "",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "1kg": "500",
+        "0.5kg": "1280"
+      },
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "emptyBales": "",
+      "seals": ""
     },
     {
       "bales": "1200",
