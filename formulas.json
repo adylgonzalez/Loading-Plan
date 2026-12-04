@@ -1,6 +1,18 @@
 {
   "formulas": [
     {
+      "bales": "1230",
+      "type": "1kg",
+      "title": "19 lines",
+      "formula": "55*3+68*15+45",
+      "plate": "KBL 538K",
+      "date": "2026-12-04",
+      "dateDisplay": "4 Dec 2026",
+      "bay": "6",
+      "invoice": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "590",
       "type": "2kg+1kg",
       "title": "Umi hbf 300 ajab 290",
