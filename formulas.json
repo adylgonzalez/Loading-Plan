@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxafiienobvl7",
-      "updatedAt": 1796476146863,
+      "updatedAt": 1796476307852,
       "bales": "1230",
       "type": "1kg+0.5kg",
       "formula": "40*4+52*10+51*10+40",
@@ -12,7 +12,7 @@
       "dateDisplay": "5 Dec 2026 16:08",
       "bay": "6",
       "loaders": "",
-      "loadingNotes": "",
+      "loadingNotes": "1kg - 40*4+52*9+2\n0.5k - 50+51*10+40",
       "typeBreakdown": {
         "1kg": "630",
         "0.5kg": "1200"
