@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "mxafiienobvl7",
+      "updatedAt": 1796476146863,
+      "bales": "1230",
+      "type": "1kg+0.5kg",
+      "formula": "40*4+52*10+51*10+40",
+      "plate": "KCN 139Z",
+      "date": "2026-12-05",
+      "time": "16:08",
+      "dateDisplay": "5 Dec 2026 16:08",
+      "bay": "6",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "1kg": "630",
+        "0.5kg": "1200"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxaehfljs0t2x",
       "updatedAt": 1796474416951,
       "bales": "1150",
