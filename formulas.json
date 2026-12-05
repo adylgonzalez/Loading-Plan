@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxakg3y9vzqa1",
+      "updatedAt": 1796484432898,
+      "bales": "1240",
+      "type": "1kg",
+      "formula": "54*22+52",
+      "plate": "KDZ 564B",
+      "date": "2026-12-05",
+      "time": "18:26",
+      "dateDisplay": "5 Dec 2026 18:26",
+      "bay": "4",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxajrvqzptuql",
       "updatedAt": 1796483302523,
       "bales": "960",
