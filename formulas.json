@@ -1924,31 +1924,6 @@
       "status": "done"
     },
     {
-      "id": "mxaehfljs0t2x",
-      "updatedAt": 1796478340150,
-      "bales": "1150",
-      "type": "2kg+1kg",
-      "formula": "50*3+68*14+48",
-      "plate": "KCS 093Y",
-      "date": "2026-12-05",
-      "time": "15:40",
-      "dateDisplay": "5 Dec 2026 15:40",
-      "bay": "5",
-      "loaders": "",
-      "loadingNotes": "2kg - 50*3+68*6+32\n1kg - 36+68*7+48",
-      "typeBreakdown": {
-        "2kg": "590",
-        "1kg": "560"
-      },
-      "docInvoice": true,
-      "docEmpty": false,
-      "docSeals": true,
-      "invoice": "",
-      "emptyBales": "",
-      "seals": "8",
-      "status": "unfinished"
-    },
-    {
       "id": "mxadazql138i7",
       "updatedAt": 1796476064153,
       "bales": "590",
