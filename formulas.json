@@ -1,6 +1,30 @@
 {
   "formulas": [
     {
+      "id": "mxaehfljs0t2x",
+      "updatedAt": 1796474416951,
+      "bales": "1150",
+      "type": "2kg+1kg",
+      "formula": "50*4+75*12+50",
+      "plate": "KCS 093Y",
+      "date": "2026-12-05",
+      "time": "15:40",
+      "dateDisplay": "5 Dec 2026 15:40",
+      "bay": "5",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "1kg": "560"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "8",
+      "status": "unfinished"
+    },
+    {
       "id": "mxadazql138i7",
       "updatedAt": 1796472436845,
       "bales": "590",
@@ -24,7 +48,7 @@
     },
     {
       "id": "mxaczar2namof",
-      "updatedAt": 1796471891246,
+      "updatedAt": 1796474434019,
       "bales": "1190",
       "type": "1kg+0.5kg",
       "formula": "46*5+66*8+67+55*6+35",
@@ -45,7 +69,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxa5j9kz34c5b",
