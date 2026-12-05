@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxa9zw1sfszwm",
+      "updatedAt": 1796466880002,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "56*20+55*2",
+      "plate": "KDK 283G",
+      "date": "2026-12-05",
+      "time": "00:34",
+      "dateDisplay": "5 Dec 2026 00:34",
+      "bay": "6",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "bales": "1230",
       "type": "2kg",
       "title": "A 1150 ASR 80",
