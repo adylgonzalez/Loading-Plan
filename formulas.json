@@ -1,18 +1,40 @@
 {
   "formulas": [
     {
+      "id": "mxag2y7cyyulc",
+      "updatedAt": 1796477100456,
+      "bales": "590",
+      "type": "2kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCL 277X",
+      "date": "2026-12-05",
+      "time": "16:24",
+      "dateDisplay": "5 Dec 2026 16:24",
+      "bay": "",
+      "loaders": "Omar, Hamisi",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxafiienobvl7",
-      "updatedAt": 1796476307852,
+      "updatedAt": 1796476838288,
       "bales": "1230",
       "type": "1kg+0.5kg",
-      "formula": "40*4+52*10+51*10+40",
+      "formula": "45*4+56*6+57*2+50*12",
       "plate": "KCN 139Z",
       "date": "2026-12-05",
       "time": "16:08",
       "dateDisplay": "5 Dec 2026 16:08",
       "bay": "6",
       "loaders": "",
-      "loadingNotes": "1kg - 40*4+52*9+2\n0.5k - 50+51*10+40",
+      "loadingNotes": "1kg - 40*4+52*9+2\n0.5k - 100*12",
       "typeBreakdown": {
         "1kg": "630",
         "0.5kg": "1200"
@@ -1974,6 +1996,31 @@
       "emptyBales": "",
       "seals": "",
       "status": "done"
+    },
+    {
+      "id": "mxafiienobvl7",
+      "updatedAt": 1796476307852,
+      "bales": "1230",
+      "type": "1kg+0.5kg",
+      "formula": "40*4+52*10+51*10+40",
+      "plate": "KCN 139Z",
+      "date": "2026-12-05",
+      "time": "16:08",
+      "dateDisplay": "5 Dec 2026 16:08",
+      "bay": "6",
+      "loaders": "",
+      "loadingNotes": "1kg - 40*4+52*9+2\n0.5k - 50+51*10+40",
+      "typeBreakdown": {
+        "1kg": "630",
+        "0.5kg": "1200"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
     }
   ]
 }
