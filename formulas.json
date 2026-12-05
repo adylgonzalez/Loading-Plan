@@ -2000,7 +2000,7 @@
     },
     {
       "id": "mxakhlgvuwvj5",
-      "updatedAt": 1796484502255,
+      "updatedAt": 1796494175034,
       "bales": "1150",
       "type": "2kg",
       "formula": "46*25",
@@ -2018,11 +2018,11 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxakg3y9vzqa1",
-      "updatedAt": 1796484432898,
+      "updatedAt": 1796494177203,
       "bales": "1240",
       "type": "1kg",
       "formula": "54*22+52",
@@ -2040,11 +2040,11 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxajrvqzptuql",
-      "updatedAt": 1796483302523,
+      "updatedAt": 1796494179029,
       "bales": "960",
       "type": "2kg",
       "formula": "80*12",
@@ -2062,7 +2062,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxain1xhh026d",
