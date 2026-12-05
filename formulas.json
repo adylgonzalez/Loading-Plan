@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxadazql138i7",
+      "updatedAt": 1796472436845,
+      "bales": "590",
+      "type": "2kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCL 795Y",
+      "date": "2026-12-05",
+      "time": "15:06",
+      "dateDisplay": "5 Dec 2026 15:06",
+      "bay": "4",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxaczar2namof",
       "updatedAt": 1796471891246,
       "bales": "1190",
