@@ -1975,17 +1975,17 @@
     },
     {
       "id": "mxafiienobvl7",
-      "updatedAt": 1796476307852,
+      "updatedAt": 1796479139980,
       "bales": "1230",
       "type": "1kg+0.5kg",
-      "formula": "40*4+52*10+51*10+40",
+      "formula": "45*4+56*6+57*2+50*12",
       "plate": "KCN 139Z",
       "date": "2026-12-05",
       "time": "16:08",
       "dateDisplay": "5 Dec 2026 16:08",
       "bay": "6",
       "loaders": "",
-      "loadingNotes": "1kg - 40*4+52*9+2\n0.5k - 50+51*10+40",
+      "loadingNotes": "1kg - 45*4+56*6+57*2\n0.5k - 50*12",
       "typeBreakdown": {
         "1kg": "630",
         "0.5kg": "1200"
