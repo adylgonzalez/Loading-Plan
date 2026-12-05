@@ -1,8 +1,57 @@
 {
   "formulas": [
     {
+      "id": "mxa3opua6zkj1",
+      "updatedAt": 1796456281042,
+      "bales": "1250",
+      "type": "2kg+1kg",
+      "formula": "50*24+50",
+      "plate": "KCE 447V",
+      "date": "",
+      "time": "",
+      "dateDisplay": "",
+      "bay": "6",
+      "loaders": "Titus",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "1200",
+        "1kg": "50"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
+      "id": "mxa3kpf13lna1",
+      "updatedAt": 1796456093869,
+      "bales": "1150",
+      "type": "1kg",
+      "formula": "30*3+35+45*2+55*17",
+      "plate": "KCG 425R",
+      "date": "2026-12-05",
+      "time": "10:34",
+      "dateDisplay": "5 Dec 2026 10:34",
+      "bay": "4",
+      "loaders": "Omar,",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "1kg": "1150"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxa1hqnhybwwl",
-      "updatedAt": 1796452596270,
+      "updatedAt": 1796455305100,
       "bales": "750",
       "type": "2kg",
       "formula": "54*8+53*6",
@@ -22,11 +71,11 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxa0uk772586q",
-      "updatedAt": 1796451514819,
+      "updatedAt": 1796455307492,
       "bales": "2280",
       "type": "0.5kg",
       "formula": "60*4+80*4+104*3+102*13+82",
@@ -46,11 +95,11 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mx9zxto21mjyq",
-      "updatedAt": 1796449987442,
+      "updatedAt": 1796455309044,
       "bales": "1200",
       "type": "2kg",
       "formula": "30*9+58*14+59*2",
@@ -70,7 +119,7 @@
       "invoice": "",
       "emptyBales": "5",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "bales": "1230",
