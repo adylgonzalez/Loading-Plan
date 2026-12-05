@@ -1,6 +1,30 @@
 {
   "formulas": [
     {
+      "id": "mxa0uk772586q",
+      "updatedAt": 1796451514819,
+      "bales": "2280",
+      "type": "0.5kg",
+      "formula": "60*4+80*4+104*3+102*13+82",
+      "plate": "KCC 785W",
+      "date": "2026-12-05",
+      "time": "09:16",
+      "dateDisplay": "5 Dec 2026 09:16",
+      "bay": "4",
+      "loaders": "Omar, Hamisi",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "0.5kg": "2280"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mx9zxto21mjyq",
       "updatedAt": 1796449987442,
       "bales": "1200",
