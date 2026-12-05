@@ -1975,7 +1975,7 @@
     },
     {
       "id": "mxafiienobvl7",
-      "updatedAt": 1796479139980,
+      "updatedAt": 1796479348953,
       "bales": "1230",
       "type": "1kg+0.5kg",
       "formula": "45*4+56*6+57*2+50*12",
@@ -1996,7 +1996,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     }
   ]
 }
