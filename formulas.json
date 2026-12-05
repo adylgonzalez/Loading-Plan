@@ -1,6 +1,30 @@
 {
   "formulas": [
     {
+      "id": "mxa1hqnhybwwl",
+      "updatedAt": 1796452596270,
+      "bales": "750",
+      "type": "2kg",
+      "formula": "54*8+53*6",
+      "plate": "KAV 208S",
+      "date": "2026-12-05",
+      "time": "09:36",
+      "dateDisplay": "5 Dec 2026 09:36",
+      "bay": "6",
+      "loaders": "Titus, Fadhil",
+      "loadingNotes": "Lotus hbf 570\nAjab hbf 50\nAjab s/r 130",
+      "typeBreakdown": {
+        "2kg": "750"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxa0uk772586q",
       "updatedAt": 1796451514819,
       "bales": "2280",
