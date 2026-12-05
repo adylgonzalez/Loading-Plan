@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxa7d8okv2fl6",
+      "updatedAt": 1796462464052,
+      "bales": "2460",
+      "type": "0.5kg",
+      "formula": "99*10+98*15",
+      "plate": "KDY 118J",
+      "date": "2026-12-05",
+      "time": "12:35",
+      "dateDisplay": "5 Dec 2026 12:35",
+      "bay": "4",
+      "loaders": "Omar, Hamisi",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxa5j9kz34c5b",
       "updatedAt": 1796459385923,
       "bales": "1150",
