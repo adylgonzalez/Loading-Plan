@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxa3opua6zkj1",
-      "updatedAt": 1796456281042,
+      "updatedAt": 1796456495709,
       "bales": "1250",
       "type": "2kg+1kg",
       "formula": "50*24+50",
@@ -11,7 +11,7 @@
       "time": "",
       "dateDisplay": "",
       "bay": "6",
-      "loaders": "Titus",
+      "loaders": "Titus, Fadhil",
       "loadingNotes": "",
       "typeBreakdown": {
         "2kg": "1200",
