@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxakhlgvuwvj5",
+      "updatedAt": 1796484502255,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "46*25",
+      "plate": "KCM 585Z",
+      "date": "2026-12-05",
+      "time": "18:28",
+      "dateDisplay": "5 Dec 2026 18:28",
+      "bay": "6",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxakg3y9vzqa1",
       "updatedAt": 1796484432898,
       "bales": "1240",
