@@ -26,7 +26,7 @@
     },
     {
       "id": "mxadazql138i7",
-      "updatedAt": 1796472436845,
+      "updatedAt": 1796476064153,
       "bales": "590",
       "type": "2kg",
       "formula": "40*2+50*6+45*4+30",
@@ -44,7 +44,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxaczar2namof",
