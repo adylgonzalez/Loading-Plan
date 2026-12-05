@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxa5fm264fpz4",
-      "updatedAt": 1796459215470,
+      "updatedAt": 1796459232411,
       "bales": "1150",
       "type": "1kg",
       "formula": "30*3+35+55*17+45*2    \n  .          ,",
@@ -11,7 +11,7 @@
       "time": "11:26",
       "dateDisplay": "5 Dec 2026 11:26",
       "bay": "4",
-      "loaders": "Omar,",
+      "loaders": "Omar, Hamisi",
       "loadingNotes": "",
       "typeBreakdown": null,
       "docInvoice": true,
