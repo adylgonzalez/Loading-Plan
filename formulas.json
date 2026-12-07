@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxdmcabcxdup4",
-      "updatedAt": 1796669012280,
+      "updatedAt": 1796669040476,
       "bales": "1230",
       "type": "2kg",
       "formula": "72*11+73*6",
@@ -11,7 +11,7 @@
       "time": "21:42",
       "dateDisplay": "7 Dec 2026 21:42",
       "bay": "",
-      "loaders": "Eddy, Ogicha",
+      "loaders": "Eddy, Ogicho",
       "loadingNotes": "",
       "typeBreakdown": null,
       "docInvoice": false,
@@ -24,7 +24,7 @@
     },
     {
       "id": "mxdjypl7mra2q",
-      "updatedAt": 1796665019659,
+      "updatedAt": 1796669031792,
       "bales": "1150",
       "type": "2kg",
       "formula": "40*4+50*19+40",
@@ -42,7 +42,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxdjo7104h008",
