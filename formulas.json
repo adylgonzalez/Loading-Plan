@@ -68,10 +68,10 @@
     },
     {
       "id": "mxdjewcj9ef0b",
-      "updatedAt": 1796665493440,
+      "updatedAt": 1796669544603,
       "bales": "1230",
       "type": "0.5kg",
-      "formula": "53*3+51*21",
+      "formula": "53*3+45*21+42*3",
       "plate": "KDW 102T",
       "date": "2026-12-07",
       "time": "20:21",
