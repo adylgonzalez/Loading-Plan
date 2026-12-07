@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdmcabcxdup4",
+      "updatedAt": 1796669012280,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "72*11+73*6",
+      "plate": "KDV 251H",
+      "date": "2026-12-07",
+      "time": "21:42",
+      "dateDisplay": "7 Dec 2026 21:42",
+      "bay": "",
+      "loaders": "Eddy, Ogicha",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdjypl7mra2q",
       "updatedAt": 1796665019659,
       "bales": "1150",
