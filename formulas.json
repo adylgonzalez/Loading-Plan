@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdxbz29d79hi",
+      "updatedAt": 1796687473473,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "30*3+40+50*19+40+30",
+      "plate": "KCA 836Z",
+      "date": "2026-12-07",
+      "time": "02:50",
+      "dateDisplay": "7 Dec 2026 02:50",
+      "bay": "3",
+      "loaders": "Umar, Titus",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdwe06l9df4f",
       "updatedAt": 1796685888621,
       "bales": "1150",
