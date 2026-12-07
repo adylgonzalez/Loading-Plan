@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdrd3e5moiqm",
+      "updatedAt": 1796677448045,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KDV 487X",
+      "date": "2026-12-08",
+      "time": "00:03",
+      "dateDisplay": "8 Dec 2026 00:03",
+      "bay": "3",
+      "loaders": "Umar,",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdosx97tgh6d",
       "updatedAt": 1796675051738,
       "bales": "1200",
