@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "mxdn0crndoue1",
+      "updatedAt": 1796670135203,
+      "bales": "590",
+      "type": "2kg+1kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCU 203W",
+      "date": "2026-12-07",
+      "time": "22:01",
+      "dateDisplay": "7 Dec 2026 22:01",
+      "bay": "2",
+      "loaders": "Mark, Victoe",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "160",
+        "1kg": "430"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "2",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdmcabcxdup4",
       "updatedAt": 1796669040476,
       "bales": "1230",
