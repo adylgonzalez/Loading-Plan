@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdp5vsyzpjww",
+      "updatedAt": 1796673752386,
+      "bales": "1230",
+      "type": "1kg",
+      "formula": "54*11+53*12",
+      "plate": "KDX 440F",
+      "date": "2026-12-07",
+      "time": "23:02",
+      "dateDisplay": "7 Dec 2026 23:02",
+      "bay": "2",
+      "loaders": "Mark, Victor",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdosx97tgh6d",
       "updatedAt": 1796673147740,
       "bales": "1200",
