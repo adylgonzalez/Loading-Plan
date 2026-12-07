@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "mxdrnst3vouu0",
-      "updatedAt": 1796677947543,
+      "updatedAt": 1796678944356,
       "bales": "1230",
       "type": "2kg",
-      "formula": "31*3+40+54*19+40+31",
+      "formula": "33*3+46+55*19+40",
       "plate": "KFW 426U",
       "date": "2026-12-07",
       "time": "00:11",
