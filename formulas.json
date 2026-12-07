@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdrnst3vouu0",
+      "updatedAt": 1796677947543,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "31*3+40+54*19+40+31",
+      "plate": "KFW 426U",
+      "date": "2026-12-07",
+      "time": "00:11",
+      "dateDisplay": "7 Dec 2026 00:11",
+      "bay": "Bay 1",
+      "loaders": "Eddy, Ogicho2",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdrd3e5moiqm",
       "updatedAt": 1796677479444,
       "bales": "1200",
