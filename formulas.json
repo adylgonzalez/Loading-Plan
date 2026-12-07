@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdosx97tgh6d",
+      "updatedAt": 1796673147740,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KDD 038Y",
+      "date": "2026-12-07",
+      "time": "22:52",
+      "dateDisplay": "7 Dec 2026 22:52",
+      "bay": "1",
+      "loaders": "Eddy, Ogicho",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdo59jh4rwss",
       "updatedAt": 1796672043917,
       "bales": "1150",
