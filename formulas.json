@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "mxdsj5szjaaxh",
+      "updatedAt": 1796679410723,
+      "bales": "1190",
+      "type": "2kg+0.5kg",
+      "formula": "46*5+56*10+50*8",
+      "plate": "KCM 109Y",
+      "date": "2026-12-07",
+      "time": "00:36",
+      "dateDisplay": "7 Dec 2026 00:36",
+      "bay": "2",
+      "loaders": "Mark, Victor",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "790",
+        "0.5kg": "800"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdrnst3vouu0",
       "updatedAt": 1796678944356,
       "bales": "1230",
