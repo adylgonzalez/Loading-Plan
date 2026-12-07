@@ -2154,7 +2154,7 @@
     },
     {
       "id": "mxdo59jh4rwss",
-      "updatedAt": 1796672043917,
+      "updatedAt": 1796675442332,
       "bales": "1150",
       "type": "All",
       "formula": "46*25",
@@ -2176,7 +2176,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxdn0crndoue1",
