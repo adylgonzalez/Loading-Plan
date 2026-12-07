@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxdswkr8tc81y",
+      "updatedAt": 1796680036628,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "70*10+63*5+45*3",
+      "plate": "KCS 091Y",
+      "date": "2026-12-07",
+      "time": "00:46",
+      "dateDisplay": "7 Dec 2026 00:46",
+      "bay": "3",
+      "loaders": "Umar, Titus",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxdsj5szjaaxh",
       "updatedAt": 1796679410723,
       "bales": "1190",
