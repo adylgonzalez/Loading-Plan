@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxf8rfvejinm3",
+      "updatedAt": 1796767137050,
+      "bales": "1270",
+      "type": "2kg",
+      "formula": "40*5+54*10+53*10",
+      "plate": "KCD 780T",
+      "date": "2026-12-08",
+      "time": "00:58",
+      "dateDisplay": "8 Dec 2026 00:58",
+      "bay": "",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxakhlgvuwvj5",
       "updatedAt": 1796494175034,
       "bales": "1150",
