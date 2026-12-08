@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxf11bxhchuz5",
-      "updatedAt": 1796754161573,
+      "updatedAt": 1796757330964,
       "bales": "1150",
       "type": "All",
       "formula": "46*25",
@@ -24,7 +24,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxeysmtbmf3wt",
