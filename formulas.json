@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxeysmtbmf3wt",
-      "updatedAt": 1796750396543,
+      "updatedAt": 1796752189867,
       "bales": "590",
       "type": "1kg+0.5kg",
       "formula": "40*2+50*6+45*4+30",
@@ -23,11 +23,11 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxey1ttikm2zr",
-      "updatedAt": 1796749145910,
+      "updatedAt": 1796752191305,
       "bales": "1150",
       "type": "2kg",
       "formula": "30*3+40+50*19+40+30",
@@ -45,7 +45,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxe27nb36z6h9",
