@@ -1,6 +1,32 @@
 {
   "formulas": [
     {
+      "id": "mxf11bxhchuz5",
+      "updatedAt": 1796754161573,
+      "bales": "1150",
+      "type": "All",
+      "formula": "46*25",
+      "plate": "KCF 283D",
+      "date": "2026-12-08",
+      "time": "21:22",
+      "dateDisplay": "8 Dec 2026 21:22",
+      "bay": "1",
+      "loaders": "Jared, Fadhili",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "900",
+        "1kg": "150",
+        "0.5kg": "200"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxeysmtbmf3wt",
       "updatedAt": 1796752189867,
       "bales": "590",
