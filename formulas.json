@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "mxffaaqygudi5",
-      "updatedAt": 1796778313649,
+      "updatedAt": 1796778350494,
       "bales": "1200",
       "type": "2kg+1kg",
-      "formula": "50*5+63*10+64*5",
+      "formula": "50*5+64*5+63*10",
       "plate": "KDZ 429K",
       "date": "2026-12-08",
       "time": "04:01",
