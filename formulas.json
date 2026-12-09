@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxfhxcxu2v4yr",
-      "updatedAt": 1796782529732,
+      "updatedAt": 1796784188407,
       "bales": "1200",
       "type": "2kg+1kg",
       "formula": "50*5+64*5+63*10",
@@ -14,8 +14,8 @@
       "loaders": "",
       "loadingNotes": "",
       "typeBreakdown": {
-        "2kg": "650",
-        "1kg": "550"
+        "2kg": "550",
+        "1kg": "650"
       },
       "docInvoice": false,
       "docEmpty": false,
