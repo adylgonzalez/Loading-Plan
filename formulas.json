@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxix5xyzufazm",
+      "updatedAt": 1796989523004,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "53*4+52*19",
+      "plate": "KDT 422X",
+      "date": "2026-12-11",
+      "time": "14:45",
+      "dateDisplay": "11 Dec 2026 14:45",
+      "bay": "",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxiw77rgl7lxs",
       "updatedAt": 1796987902732,
       "bales": "2280",
