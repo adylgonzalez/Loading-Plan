@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxj3j6wongilj",
-      "updatedAt": 1797000218808,
+      "updatedAt": 1797000925508,
       "bales": "1200",
       "type": "2kg+1kg",
       "formula": "49*5+62*11+55*3+54*2",
@@ -12,7 +12,7 @@
       "dateDisplay": "11 Dec 2026 17:43",
       "bay": "",
       "loaders": "",
-      "loadingNotes": "",
+      "loadingNotes": "Lotus 2kg 300\nLotus 1kg 300\nAjab hbf 1kg 600",
       "typeBreakdown": null,
       "docInvoice": false,
       "docEmpty": true,
