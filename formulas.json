@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxikwxojwmy45",
-      "updatedAt": 1796968947331,
+      "updatedAt": 1796969772423,
       "bales": "590",
       "type": "2kg",
       "formula": "40*2+50*6+45*4+30",
@@ -11,7 +11,7 @@
       "time": "09:01",
       "dateDisplay": "11 Dec 2026 09:01",
       "bay": "5",
-      "loaders": "",
+      "loaders": "Moses, Collins",
       "loadingNotes": "",
       "typeBreakdown": null,
       "docInvoice": false,
