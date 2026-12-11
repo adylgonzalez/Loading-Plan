@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxj0d9y26dggw",
+      "updatedAt": 1796994903962,
+      "bales": "1100",
+      "type": "2kg",
+      "formula": "30*4+40*3+53*15+35+30",
+      "plate": "KCD 931N",
+      "date": "2026-12-11",
+      "time": "16:14",
+      "dateDisplay": "11 Dec 2026 16:14",
+      "bay": "4",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxix5xyzufazm",
       "updatedAt": 1796993700588,
       "bales": "1200",
