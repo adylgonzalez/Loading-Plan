@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxikqoihv9z5i",
+      "updatedAt": 1796968655513,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KCR 004J",
+      "date": "2026-12-11",
+      "time": "08:57",
+      "dateDisplay": "11 Dec 2026 08:57",
+      "bay": "4",
+      "loaders": "George, Majani",
+      "loadingNotes": "Lotus hbf 600\nAjab sr 600",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxffaaqygudi5",
       "updatedAt": 1796782451609,
       "bales": "1200",
