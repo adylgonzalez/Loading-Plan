@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxkdy4i2qnvgf",
-      "updatedAt": 1797078177866,
+      "updatedAt": 1797078732835,
       "bales": "1100",
       "type": "1kg",
       "formula": "30*3+35+46*2+55*13+56*3",
@@ -11,7 +11,7 @@
       "time": "15:22",
       "dateDisplay": "12 Dec 2026 15:22",
       "bay": "6",
-      "loaders": "",
+      "loaders": "Stanely, sospeter",
       "loadingNotes": "",
       "typeBreakdown": null,
       "docInvoice": true,
