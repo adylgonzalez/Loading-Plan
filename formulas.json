@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxkad7y41vric",
+      "updatedAt": 1797072163708,
+      "bales": "1230",
+      "type": "1kg",
+      "formula": "57*10+55*12",
+      "plate": "KBZ 296R",
+      "date": "2026-12-12",
+      "time": "13:42",
+      "dateDisplay": "12 Dec 2026 13:42",
+      "bay": "4",
+      "loaders": "Dickson, George",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxk5h7i5vey0x",
       "updatedAt": 1797072083265,
       "bales": "2460",
