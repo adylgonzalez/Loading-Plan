@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "mxk14ztxbpk0t",
-      "updatedAt": 1797056663397,
+      "updatedAt": 1797061104170,
       "bales": "1150",
       "type": "2kg+0.5kg",
-      "formula": "46*5+56*5+40+60*10",
+      "formula": "46*5+56*5+40+15+50*11+35",
       "plate": "KCL 989Y",
       "date": "2026-12-12",
       "time": "09:24",
@@ -23,7 +23,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "3",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxj413dnpycw5",
