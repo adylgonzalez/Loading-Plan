@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnkuucffzqkc",
+      "updatedAt": 1797271180575,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "40*5+50*19",
+      "plate": "KBQ 356L",
+      "date": "2026-12-14",
+      "time": "20:59",
+      "dateDisplay": "14 Dec 2026 20:59",
+      "bay": "1",
+      "loaders": "Isogol, Makau",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnj7p2d6kb6h",
       "updatedAt": 1797270844932,
       "bales": "1230",
