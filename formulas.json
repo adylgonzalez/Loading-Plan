@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnv858u0zouy",
+      "updatedAt": 1797288597390,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "46*25",
+      "plate": "KDZ 394P",
+      "date": "2026-12-14",
+      "time": "01:56",
+      "dateDisplay": "14 Dec 2026 01:56",
+      "bay": "1",
+      "loaders": "Isagol, Makau",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxkcx11qwbpl0",
       "updatedAt": 1797082166047,
       "bales": "2280",
