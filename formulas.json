@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnq2s736w66s",
+      "updatedAt": 1797279949119,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "56*20+55*2",
+      "plate": "KEA 463S",
+      "date": "2026-12-14",
+      "time": "23:25",
+      "dateDisplay": "14 Dec 2026 23:25",
+      "bay": "2",
+      "loaders": "Odie, Ologi",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnpuijgelets",
       "updatedAt": 1797279563356,
       "bales": "1200",
