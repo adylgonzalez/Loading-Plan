@@ -24,7 +24,7 @@
     },
     {
       "id": "mxnq2s736w66s",
-      "updatedAt": 1797279949119,
+      "updatedAt": 1797284628708,
       "bales": "1230",
       "type": "2kg",
       "formula": "56*20+55*2",
@@ -42,7 +42,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxnpuijgelets",
