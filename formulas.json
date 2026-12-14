@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnljv6qs9xhy",
+      "updatedAt": 1797272348066,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "40*4+50*19+40",
+      "plate": "KDC 037X",
+      "date": "2026-12-14",
+      "time": "21:18",
+      "dateDisplay": "14 Dec 2026 21:18",
+      "bay": "2",
+      "loaders": "Odie, ologi",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnl3jtrtszcm",
       "updatedAt": 1797271586847,
       "bales": "1230",
