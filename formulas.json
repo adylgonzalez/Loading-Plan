@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnuc7vtcbm8g",
+      "updatedAt": 1797287107817,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "35*3+40*2+50*19+15",
+      "plate": "KCG 288C",
+      "date": "2026-12-14",
+      "time": "01:24",
+      "dateDisplay": "14 Dec 2026 01:24",
+      "bay": "3",
+      "loaders": "Barongo, Omoto",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxntpsusa71gt",
       "updatedAt": 1797286061908,
       "bales": "1150",
