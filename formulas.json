@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnrnsw22lsjw",
+      "updatedAt": 1797282609410,
+      "bales": "1200",
+      "type": "1kg",
+      "formula": "54*10+55*12",
+      "plate": "KBN 473V",
+      "date": "2026-12-14",
+      "time": "00:09",
+      "dateDisplay": "14 Dec 2026 00:09",
+      "bay": "3",
+      "loaders": "Barongo",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnq2s736w66s",
       "updatedAt": 1797279949119,
       "bales": "1230",
