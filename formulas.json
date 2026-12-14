@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnj7p2d6kb6h",
+      "updatedAt": 1797268421029,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "68*15+70*3",
+      "plate": "KDU 331B",
+      "date": "2026-12-14",
+      "time": "20:13",
+      "dateDisplay": "14 Dec 2026 20:13",
+      "bay": "3",
+      "loaders": "Eden, Omotu",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnix85joek8k",
       "updatedAt": 1797267932551,
       "bales": "1150",
