@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxnix85joek8k",
+      "updatedAt": 1797267932551,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "45*6+50*6+45*8+44*5",
+      "plate": "KBT 453F",
+      "date": "2026-12-14",
+      "time": "20:05",
+      "dateDisplay": "14 Dec 2026 20:05",
+      "bay": "2",
+      "loaders": "Odie,Ologi",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxniv6ftvv3c4",
       "updatedAt": 1797267837017,
       "bales": "1200",
