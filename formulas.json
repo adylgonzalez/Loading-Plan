@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxnj7p2d6kb6h",
-      "updatedAt": 1797268421029,
+      "updatedAt": 1797270844932,
       "bales": "1230",
       "type": "2kg",
       "formula": "68*15+70*3",
@@ -20,7 +20,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxnix85joek8k",
