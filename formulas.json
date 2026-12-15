@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxp1v26wbkutv",
+      "updatedAt": 1797360210392,
+      "bales": "710",
+      "type": "2kg",
+      "formula": "47*10+48*5",
+      "plate": "KCJ 579X",
+      "date": "2026-12-15",
+      "time": "21:43",
+      "dateDisplay": "15 Dec 2026 21:43",
+      "bay": "3",
+      "loaders": "Abongo, Joseph",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxp0jdl8qj50a",
       "updatedAt": 1797357985676,
       "bales": "1150",
