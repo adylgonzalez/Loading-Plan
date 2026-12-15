@@ -1,6 +1,32 @@
 {
   "formulas": [
     {
+      "id": "mxnza2sxlpktk",
+      "updatedAt": 1797295406001,
+      "bales": "1150",
+      "type": "All",
+      "formula": "46*25",
+      "plate": "KBR 123K",
+      "date": "2026-12-14",
+      "time": "03:42",
+      "dateDisplay": "14 Dec 2026 03:42",
+      "bay": "3",
+      "loaders": "Barongo, Omoto",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "900",
+        "1kg": "150",
+        "0.5kg": "200"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxny2w7ogveax",
       "updatedAt": 1797293443811,
       "bales": "1150",
