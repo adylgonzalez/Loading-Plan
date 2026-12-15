@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxo3qw922afb4",
+      "updatedAt": 1797302909126,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "46*5+56*12+50*4+48",
+      "plate": "KCL 978Y",
+      "date": "2026-12-14",
+      "time": "05:48",
+      "dateDisplay": "14 Dec 2026 05:48",
+      "bay": "1",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxo2udhjx2qfj",
       "updatedAt": 1797301391815,
       "bales": "1200",
