@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxoyd9g3z53wy",
+      "updatedAt": 1797354341139,
+      "bales": "590",
+      "type": "2kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCW 415H",
+      "date": "2026-12-15",
+      "time": "20:05",
+      "dateDisplay": "15 Dec 2026 20:05",
+      "bay": "3",
+      "loaders": "Josepg, Abongo",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxoy7v6y9c02v",
       "updatedAt": 1797354089386,
       "bales": "1150",
