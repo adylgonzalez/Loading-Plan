@@ -68,11 +68,11 @@
     },
     {
       "id": "mxoy6b1ojk5qp",
-      "updatedAt": 1797354016620,
+      "updatedAt": 1797358265061,
       "bales": "1200",
       "type": "2kg",
       "formula": "48*25",
-      "plate": "KDA 132C",
+      "plate": "KDS 132C",
       "date": "2026-12-15",
       "time": "20:00",
       "dateDisplay": "15 Dec 2026 20:00",
@@ -86,7 +86,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxo3v0nyzjkem",
