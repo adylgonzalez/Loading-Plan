@@ -28,7 +28,7 @@
     },
     {
       "id": "mxnza2sxlpktk",
-      "updatedAt": 1797295406001,
+      "updatedAt": 1797297132399,
       "bales": "1150",
       "type": "All",
       "formula": "46*25",
@@ -44,8 +44,8 @@
         "1kg": "150",
         "0.5kg": "200"
       },
-      "docInvoice": false,
-      "docEmpty": true,
+      "docInvoice": true,
+      "docEmpty": false,
       "docSeals": false,
       "invoice": "",
       "emptyBales": "",
