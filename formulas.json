@@ -24,7 +24,7 @@
     },
     {
       "id": "mxp9709rt5av9",
-      "updatedAt": 1797372543384,
+      "updatedAt": 1797377648256,
       "bales": "1230",
       "type": "2kg",
       "formula": "34*3+44*6+54*16",
@@ -42,7 +42,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxp887e0qoowm",
