@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxo1awzo86c3i",
+      "updatedAt": 1797298804356,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "53*12+54*11",
+      "plate": "KBT 070X",
+      "date": "2026-12-14",
+      "time": "04:39",
+      "dateDisplay": "14 Dec 2026 04:39",
+      "bay": "1",
+      "loaders": "Isogol, Makau",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnzttexiw5ti",
       "updatedAt": 1797296326953,
       "bales": "1150",
@@ -28,7 +50,7 @@
     },
     {
       "id": "mxnza2sxlpktk",
-      "updatedAt": 1797297132399,
+      "updatedAt": 1797297301293,
       "bales": "1150",
       "type": "All",
       "formula": "46*25",
@@ -50,7 +72,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxny2w7ogveax",
