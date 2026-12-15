@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxoy7v6y9c02v",
+      "updatedAt": 1797354089386,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "77*10+76*5",
+      "plate": "KDB 364Z",
+      "date": "2026-12-15",
+      "time": "20:01",
+      "dateDisplay": "15 Dec 2026 20:01",
+      "bay": "1",
+      "loaders": "Odongo, Brian",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxoy6b1ojk5qp",
       "updatedAt": 1797354016620,
       "bales": "1200",
