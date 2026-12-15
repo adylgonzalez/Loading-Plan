@@ -1,8 +1,30 @@
 {
   "formulas": [
     {
+      "id": "mxp5796morar8",
+      "updatedAt": 1797365818174,
+      "bales": "1230",
+      "type": "1kg",
+      "formula": "62*10+61*10",
+      "plate": "KDK 283G",
+      "date": "2026-12-15",
+      "time": "23:16",
+      "dateDisplay": "15 Dec 2026 23:16",
+      "bay": "6",
+      "loaders": "Ologi, Odie",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxp1v26wbkutv",
-      "updatedAt": 1797360210392,
+      "updatedAt": 1797361454843,
       "bales": "710",
       "type": "2kg",
       "formula": "47*10+48*5",
@@ -20,7 +42,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxp0jdl8qj50a",
