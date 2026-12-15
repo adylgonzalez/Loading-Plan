@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxpawagt66syn",
-      "updatedAt": 1797375434432,
+      "updatedAt": 1797378990860,
       "bales": "1150",
       "type": "1kg",
       "formula": "49*5+62*11+56*3+55",
@@ -20,7 +20,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxp9709rt5av9",
