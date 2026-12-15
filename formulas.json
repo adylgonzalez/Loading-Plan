@@ -24,7 +24,7 @@
     },
     {
       "id": "mxp5796morar8",
-      "updatedAt": 1797365818174,
+      "updatedAt": 1797370933438,
       "bales": "1230",
       "type": "1kg",
       "formula": "62*10+61*10",
@@ -42,7 +42,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxp1v26wbkutv",
