@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxp887e0qoowm",
+      "updatedAt": 1797370901352,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "40*5+60*10+50*6+30+20",
+      "plate": "KDC 636V",
+      "date": "2026-12-15",
+      "time": "00:41",
+      "dateDisplay": "15 Dec 2026 00:41",
+      "bay": "3",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxp5796morar8",
       "updatedAt": 1797365818174,
       "bales": "1230",
