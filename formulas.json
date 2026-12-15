@@ -2,14 +2,14 @@
   "formulas": [
     {
       "id": "mxp9709rt5av9",
-      "updatedAt": 1797372525090,
+      "updatedAt": 1797372543384,
       "bales": "1230",
       "type": "2kg",
       "formula": "34*3+44*6+54*16",
       "plate": "KDX 619T",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "time": "01:08",
-      "dateDisplay": "16 Dec 2026 01:08",
+      "dateDisplay": "15 Dec 2026 01:08",
       "bay": "1",
       "loaders": "",
       "loadingNotes": "",
