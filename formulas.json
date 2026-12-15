@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxny2w7ogveax",
+      "updatedAt": 1797293391252,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "30*3+40+50*19+40+30",
+      "plate": "KBK 354K",
+      "date": "2026-12-14",
+      "time": "03:07",
+      "dateDisplay": "14 Dec 2026 03:07",
+      "bay": "1",
+      "loaders": "Isogol, Makau",
+      "loadingNotes": "AHBF - 1020\nAM - 100\nASR - 30",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxnwslrq8dsu0",
       "updatedAt": 1797292892017,
       "bales": "1150",
