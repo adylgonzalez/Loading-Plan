@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxoy6b1ojk5qp",
+      "updatedAt": 1797354016620,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KDA 132C",
+      "date": "2026-12-15",
+      "time": "20:00",
+      "dateDisplay": "15 Dec 2026 20:00",
+      "bay": "2",
+      "loaders": "Alex, Naftal",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxo3v0nyzjkem",
       "updatedAt": 1797304160969,
       "bales": "1200",
