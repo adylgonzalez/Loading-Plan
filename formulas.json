@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxp0jdl8qj50a",
+      "updatedAt": 1797357985676,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "30*3+40+50*19+40+30",
+      "plate": "KDP 913D",
+      "date": "2026-12-15",
+      "time": "21:05",
+      "dateDisplay": "15 Dec 2026 21:05",
+      "bay": "1",
+      "loaders": "Odongo",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxoyd9g3z53wy",
       "updatedAt": 1797355352593,
       "bales": "590",
