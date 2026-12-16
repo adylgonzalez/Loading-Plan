@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxpf1u7lqwill",
+      "updatedAt": 1797382361649,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "40*4+54*19+44",
+      "plate": "KDR 752Z",
+      "date": "2026-12-15",
+      "time": "03:52",
+      "dateDisplay": "15 Dec 2026 03:52",
+      "bay": "3",
+      "loaders": "Joseph, Abongo",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxpe06kqssz90",
       "updatedAt": 1797380631738,
       "bales": "590",
