@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "mxpe06kqssz90",
+      "updatedAt": 1797380604746,
+      "bales": "590",
+      "type": "2kg+0.5kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCY 203W",
+      "date": "2026-12-15",
+      "time": "03:23",
+      "dateDisplay": "15 Dec 2026 03:23",
+      "bay": "2",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "500",
+        "0.5kg": "180"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxpd3a2xehemg",
       "updatedAt": 1797379069641,
       "bales": "1150",
