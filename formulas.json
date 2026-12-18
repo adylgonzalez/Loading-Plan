@@ -4163,7 +4163,7 @@
     },
     {
       "id": "mxt3w2vse625u",
-      "updatedAt": 1797605481880,
+      "updatedAt": 1797607038287,
       "bales": "590",
       "type": "2kg",
       "formula": "46*2+50*6+45*4+18",
@@ -4181,7 +4181,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     }
   ]
 }
