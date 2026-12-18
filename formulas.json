@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxskbnyskh3o6",
+      "updatedAt": 1797572616725,
+      "bales": "1150",
+      "type": "1kg",
+      "formula": "30*3+45+55*17+45+35",
+      "plate": "KCD 721D",
+      "date": "2026-12-18",
+      "time": "08:43",
+      "dateDisplay": "18 Dec 2026 08:43",
+      "bay": "3",
+      "loaders": "Babu, Gilbert",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxpgmm5othq80",
       "updatedAt": 1797391264218,
       "bales": "1150",
