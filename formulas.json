@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxu1skcbeylk5",
+      "updatedAt": 1797662424827,
+      "bales": "960",
+      "type": "2kg",
+      "formula": "80*12",
+      "plate": "KBR 148D",
+      "date": "2026-12-19",
+      "time": "09:38",
+      "dateDisplay": "19 Dec 2026 09:38",
+      "bay": "2",
+      "loaders": "David, Martin",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxu1hn0rsp6tu",
       "updatedAt": 1797661915083,
       "bales": "1230",
