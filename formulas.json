@@ -1,6 +1,28 @@
 {
   "formulas": [
     {
+      "id": "mxuewichmu22l",
+      "updatedAt": 1797691586152,
+      "bales": "1150",
+      "type": "1kg",
+      "formula": "25+32*4+35+40*2+63*14",
+      "plate": "KCG 288C",
+      "date": "2026-12-19",
+      "time": "15:47",
+      "dateDisplay": "19 Dec 2026 15:47",
+      "bay": "4",
+      "loaders": "Lynus,",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "done"
+    },
+    {
       "id": "mxuay4ln8um0y",
       "updatedAt": 1797682345646,
       "bales": "590",
