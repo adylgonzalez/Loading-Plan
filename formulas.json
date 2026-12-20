@@ -4477,7 +4477,7 @@
     },
     {
       "id": "KCC 793W|1230|30+55*12+54*10|2026-12-19|2kg+1kg",
-      "updatedAt": 1797677609957,
+      "updatedAt": 1797805246308,
       "bales": "1230",
       "type": "2kg+1kg",
       "formula": "30+55*12+54*10",
@@ -4499,7 +4499,7 @@
       "emptyBales": "",
       "seals": "",
       "status": "done",
-      "truckType": ""
+      "truckType": "Semi Trailer"
     },
     {
       "id": "KDY 158C|1230|87*2+88*12|2026-12-18|1kg",
