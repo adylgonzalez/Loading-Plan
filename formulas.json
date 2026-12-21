@@ -1,11 +1,60 @@
 {
   "formulas": [
     {
+      "id": "mxxkbgqx5md5b",
+      "updatedAt": 1797874961067,
+      "bales": "590",
+      "type": "1kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCW 369H",
+      "truckType": "10 Tonner",
+      "date": "2026-12-21",
+      "time": "20:41",
+      "dateDisplay": "21 Dec 2026 20:41",
+      "bay": "2",
+      "loaders": "Mark, Durens",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
+      "id": "mxxk25vs5qzeg",
+      "updatedAt": 1797875881885,
+      "bales": "590",
+      "type": "2kg+1kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCY 203W",
+      "truckType": "10 Tonner",
+      "date": "2026-12-21",
+      "time": "20:33",
+      "dateDisplay": "21 Dec 2026 20:33",
+      "bay": "",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "400",
+        "1kg": "190"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxiostaio2jv",
-      "updatedAt": 1797872201182,
+      "updatedAt": 1797874813972,
       "bales": "1250",
       "type": "1kg",
-      "formula": "54*15+55*8",
+      "formula": "57*18+56*4",
       "plate": "KDX 532Q",
       "truckType": "Semi Trailer",
       "date": "2026-12-21",
@@ -21,11 +70,11 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxxigpdp8m4uk",
-      "updatedAt": 1797871823485,
+      "updatedAt": 1797873657656,
       "bales": "1150",
       "type": "2kg",
       "formula": "46*25",
@@ -44,7 +93,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "KCL 277X|590|46*2+50*6+45*4+18|2026-12-18|2kg",
