@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "mxxoe0850rvod",
-      "updatedAt": 1797881775269,
+      "updatedAt": 1797884102333,
       "bales": "1230",
       "type": "2kg",
-      "formula": "56*20+55*2",
+      "formula": "54*11+53*12",
       "plate": "KEA 446S",
       "truckType": "Semi Trailer",
       "date": "2026-12-21",
@@ -21,7 +21,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxxo2ca2w6wdi",
