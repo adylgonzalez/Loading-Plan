@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxxl43frxh6at",
+      "updatedAt": 1797876274029,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KCG 035D",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-21",
+      "time": "21:03",
+      "dateDisplay": "21 Dec 2026 21:03",
+      "bay": "3",
+      "loaders": "Babu, Gilbert",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxkbgqx5md5b",
       "updatedAt": 1797874961067,
       "bales": "590",
