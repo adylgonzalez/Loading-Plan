@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxxn6yy4vxcut",
+      "updatedAt": 1797879767405,
+      "bales": "500",
+      "type": "2kg",
+      "formula": "50*10",
+      "plate": "KDA 329T",
+      "truckType": "Canter",
+      "date": "2026-12-21",
+      "time": "22:02",
+      "dateDisplay": "21 Dec 2026 22:02",
+      "bay": "1",
+      "loaders": "Jared, Ogicho",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxl43frxh6at",
       "updatedAt": 1797879043379,
       "bales": "1200",
