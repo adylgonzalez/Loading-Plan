@@ -1,6 +1,52 @@
 {
   "formulas": [
     {
+      "id": "mxxrarrs0nerm",
+      "updatedAt": 1797886663192,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "54*11+53*12",
+      "plate": "KEA 463S",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-21",
+      "time": "23:56",
+      "dateDisplay": "21 Dec 2026 23:56",
+      "bay": "1",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
+      "id": "mxxqk4ma0fvfd",
+      "updatedAt": 1797885420130,
+      "bales": "1270",
+      "type": "2kg",
+      "formula": "51*20+50*5",
+      "plate": "KDM 749H",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-21",
+      "time": "23:36",
+      "dateDisplay": "21 Dec 2026 23:36",
+      "bay": "2",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxoe0850rvod",
       "updatedAt": 1797884102333,
       "bales": "1230",
@@ -25,7 +71,7 @@
     },
     {
       "id": "mxxo2ca2w6wdi",
-      "updatedAt": 1797881231018,
+      "updatedAt": 1797886669635,
       "bales": "1230",
       "type": "2kg",
       "formula": "57*10+56*10+50*2",
@@ -44,7 +90,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxxn6yy4vxcut",
