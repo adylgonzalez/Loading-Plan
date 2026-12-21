@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxxo2ca2w6wdi",
+      "updatedAt": 1797881231018,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "57*10+56*10+50*2",
+      "plate": "KDT 602R",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-21",
+      "time": "22:25",
+      "dateDisplay": "21 Dec 2026 22:25",
+      "bay": "2",
+      "loaders": "Mark, Dourence",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxn6yy4vxcut",
       "updatedAt": 1797880733371,
       "bales": "500",
