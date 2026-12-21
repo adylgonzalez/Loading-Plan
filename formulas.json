@@ -4549,7 +4549,7 @@
     },
     {
       "id": "mxx91rybi5bgw",
-      "updatedAt": 1797856010435,
+      "updatedAt": 1797856214339,
       "bales": "590",
       "type": "2kg",
       "formula": "40*2+50*6+45*4+30",
@@ -4568,7 +4568,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     }
   ]
 }
