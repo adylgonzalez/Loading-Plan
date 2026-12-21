@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxxuetokmh1y4",
+      "updatedAt": 1797891891140,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KBN 473V",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "01:23",
+      "dateDisplay": "22 Dec 2026 01:23",
+      "bay": "1",
+      "loaders": "Omar, Ogicho",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxtj8u22w105",
       "updatedAt": 1797890417786,
       "bales": "1150",
