@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxxn6yy4vxcut",
-      "updatedAt": 1797879767405,
+      "updatedAt": 1797880733371,
       "bales": "500",
       "type": "2kg",
       "formula": "50*10",
@@ -21,7 +21,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxxl43frxh6at",
