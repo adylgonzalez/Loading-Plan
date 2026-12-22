@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxz9osyzv76fs",
+      "updatedAt": 1797978017196,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "30*3+40+50*19+40+30",
+      "plate": "KCF 947V",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "01:14",
+      "dateDisplay": "22 Dec 2026 01:14",
+      "bay": "1",
+      "loaders": "Eddie, Kennedy",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxz97cycpwr16",
       "updatedAt": 1797977203284,
       "bales": "1150",
