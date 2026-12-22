@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxz2otso20dvw",
+      "updatedAt": 1797966260952,
+      "bales": "500",
+      "type": "2kg",
+      "formula": "55*4+50*5+30",
+      "plate": "KDS 048U",
+      "truckType": "Canter",
+      "date": "2026-12-22",
+      "time": "22:03",
+      "dateDisplay": "22 Dec 2026 22:03",
+      "bay": "3",
+      "loaders": "Jared, Lynus",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxz21usy6esjb",
       "updatedAt": 1797965235360,
       "bales": "720",
