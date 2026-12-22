@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxzci0gywtla8",
+      "updatedAt": 1797982739170,
+      "bales": "1230",
+      "type": "1kg",
+      "formula": "56*20+55*2",
+      "plate": "KDZ 807N",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "02:37",
+      "dateDisplay": "22 Dec 2026 02:37",
+      "bay": "2",
+      "loaders": "Fadhili, Omollo",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxzcd68b9dmi6",
       "updatedAt": 1797982513355,
       "bales": "1250",
