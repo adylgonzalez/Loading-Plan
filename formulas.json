@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxzcd68b9dmi6",
+      "updatedAt": 1797982513355,
+      "bales": "1250",
+      "type": "2kg",
+      "formula": "55*8+54*15",
+      "plate": "KDX 341L",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "02:33",
+      "dateDisplay": "22 Dec 2026 02:33",
+      "bay": "1",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "3",
+      "status": "unfinished"
+    },
+    {
       "id": "mxz9osyzv76fs",
       "updatedAt": 1797981081309,
       "bales": "1150",
