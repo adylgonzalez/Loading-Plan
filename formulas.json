@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxy49s1zlqdcf",
+      "updatedAt": 1797908451911,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "50*5+49*20",
+      "plate": "KDS 873L",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-21",
+      "time": "06:00",
+      "dateDisplay": "21 Dec 2026 06:00",
+      "bay": "3",
+      "loaders": "Babu, gilbert",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxy3glk83wo3j",
       "updatedAt": 1797907090472,
       "bales": "1150",
