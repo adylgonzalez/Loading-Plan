@@ -1,6 +1,32 @@
 {
   "formulas": [
     {
+      "id": "mxz21usy6esjb",
+      "updatedAt": 1797965189170,
+      "bales": "720",
+      "type": "2kg+1kg",
+      "formula": "50*10+55*4",
+      "plate": "KBC 677M",
+      "truckType": "10 Tonner",
+      "date": "2026-12-22",
+      "time": "21:45",
+      "dateDisplay": "22 Dec 2026 21:45",
+      "bay": "2",
+      "loaders": "Fadhili, Omolla",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "320",
+        "1kg": "400"
+      },
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxyz5tg53hnfx",
       "updatedAt": 1797962443177,
       "bales": "590",
