@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxyyzpgve9tau",
+      "updatedAt": 1797960050100,
+      "bales": "1150",
+      "type": "1kg",
+      "formula": "75*10+65*5+45+30",
+      "plate": "KCS 095Y",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "20:19",
+      "dateDisplay": "22 Dec 2026 20:19",
+      "bay": "3",
+      "loaders": "Amos, Linus",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "7",
+      "status": "unfinished"
+    },
+    {
       "id": "mxy55enbh7y18",
       "updatedAt": 1797911666031,
       "bales": "1150",
