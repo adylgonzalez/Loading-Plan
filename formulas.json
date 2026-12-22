@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxy1f4nquupc0",
+      "updatedAt": 1797903662678,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "50*24",
+      "plate": "KBH 452R",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "04:40",
+      "dateDisplay": "22 Dec 2026 04:40",
+      "bay": "2",
+      "loaders": "Mark, Dourence",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxxy6k9oxw94m",
       "updatedAt": 1797903471822,
       "bales": "1200",
