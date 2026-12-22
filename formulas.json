@@ -25,7 +25,7 @@
     },
     {
       "id": "mxy3glk83wo3j",
-      "updatedAt": 1797907090472,
+      "updatedAt": 1797909288150,
       "bales": "1150",
       "type": "2kg",
       "formula": "30*3+40+50*19+40+30",
@@ -44,7 +44,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxy3afb9oqmmc",
