@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxz5w30hmf049",
+      "updatedAt": 1797971638338,
+      "bales": "1200",
+      "type": "1kg",
+      "formula": "49*5+62*11+55*3+54*2",
+      "plate": "KCL 981Y",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "23:33",
+      "dateDisplay": "22 Dec 2026 23:33",
+      "bay": "2",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "3",
+      "status": "unfinished"
+    },
+    {
       "id": "mxz2otso20dvw",
       "updatedAt": 1797968595293,
       "bales": "500",
