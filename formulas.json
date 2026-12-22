@@ -4920,7 +4920,7 @@
     },
     {
       "id": "mxz5w30hmf049",
-      "updatedAt": 1797971638338,
+      "updatedAt": 1797975142502,
       "bales": "1200",
       "type": "1kg",
       "formula": "49*5+62*11+55*3+54*2",
@@ -4939,7 +4939,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "3",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxz2otso20dvw",
