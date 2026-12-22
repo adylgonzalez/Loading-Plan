@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxxy6k9oxw94m",
-      "updatedAt": 1797898224160,
+      "updatedAt": 1797898263869,
       "bales": "1200",
       "type": "2kg",
       "formula": "50*24",
@@ -13,7 +13,7 @@
       "dateDisplay": "21 Dec 2026 03:09",
       "bay": "2",
       "loaders": "Mark, Dourence",
-      "loadingNotes": "",
+      "loadingNotes": "Ahbf 600\nSr 400\nAtta 200",
       "typeBreakdown": null,
       "docInvoice": false,
       "docEmpty": true,
