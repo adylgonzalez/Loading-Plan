@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxyz5tg53hnfx",
+      "updatedAt": 1797960335189,
+      "bales": "590",
+      "type": "2kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCL 949Y",
+      "truckType": "10 Tonner",
+      "date": "2026-12-22",
+      "time": "20:24",
+      "dateDisplay": "22 Dec 2026 20:24",
+      "bay": "1",
+      "loaders": "Eddy, Kennedy",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "2",
+      "status": "unfinished"
+    },
+    {
       "id": "mxyz29jf4zutz",
       "updatedAt": 1797960193953,
       "bales": "1200",
