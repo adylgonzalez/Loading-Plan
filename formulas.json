@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxy3glk83wo3j",
+      "updatedAt": 1797907090472,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "30*3+40+50*19+40+30",
+      "plate": "KDA 572K",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-21",
+      "time": "05:37",
+      "dateDisplay": "21 Dec 2026 05:37",
+      "bay": "1",
+      "loaders": "Omar, Ogicho",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxy3afb9oqmmc",
       "updatedAt": 1797906802437,
       "bales": "1200",
