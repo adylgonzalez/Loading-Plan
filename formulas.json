@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxyz29jf4zutz",
+      "updatedAt": 1797960169419,
+      "bales": "1200",
+      "type": "1kg",
+      "formula": "54*10+55*12",
+      "plate": "KCD 123R",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "20:21",
+      "dateDisplay": "22 Dec 2026 20:21",
+      "bay": "",
+      "loaders": "Fadhili,Dourence",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxyyzpgve9tau",
       "updatedAt": 1797960050100,
       "bales": "1150",
