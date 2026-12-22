@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "mxy55enbh7y18",
-      "updatedAt": 1797909927527,
+      "updatedAt": 1797911666031,
       "bales": "1150",
       "type": "2kg",
-      "formula": "30*3+40+50*19+40+30",
+      "formula": "30*3+40+50*20+20",
       "plate": "KCF 190W",
       "truckType": "Semi Trailer",
       "date": "2026-12-21",
@@ -21,7 +21,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxy49s1zlqdcf",
