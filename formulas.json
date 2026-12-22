@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mxyz29jf4zutz",
-      "updatedAt": 1797960169419,
+      "updatedAt": 1797960193953,
       "bales": "1200",
       "type": "1kg",
       "formula": "54*10+55*12",
@@ -12,7 +12,7 @@
       "time": "20:21",
       "dateDisplay": "22 Dec 2026 20:21",
       "bay": "",
-      "loaders": "Fadhili,Dourence",
+      "loaders": "Fadhili, Omollo",
       "loadingNotes": "",
       "typeBreakdown": null,
       "docInvoice": true,
