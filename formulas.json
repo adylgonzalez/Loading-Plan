@@ -2,15 +2,15 @@
   "formulas": [
     {
       "id": "mxy1g77tgeqxd",
-      "updatedAt": 1797903712649,
+      "updatedAt": 1797903735327,
       "bales": "1200",
       "type": "2kg",
       "formula": "48*25",
       "plate": "KCR004J",
       "truckType": "Semi Trailer",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "time": "04:41",
-      "dateDisplay": "22 Dec 2026 04:41",
+      "dateDisplay": "21 Dec 2026 04:41",
       "bay": "1",
       "loaders": "Omar, Ogicho",
       "loadingNotes": "",
