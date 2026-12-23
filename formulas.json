@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "mxzgpvzwtqtsk",
-      "updatedAt": 1797989825084,
+      "updatedAt": 1797991339379,
       "bales": "1230",
       "type": "2kg",
-      "formula": "56*20+55*2",
+      "formula": "61*10+62*10",
       "plate": "KEA 102G",
       "truckType": "Semi Trailer",
       "date": "2026-12-22",
@@ -21,7 +21,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxxuetokmh1y4",
@@ -5340,7 +5340,7 @@
     },
     {
       "id": "mxzfucbykmts5",
-      "updatedAt": 1797988353262,
+      "updatedAt": 1797991348575,
       "bales": "1150",
       "type": "2kg",
       "formula": "30*3+40+50*19+40+30",
@@ -5359,7 +5359,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxzci0gywtla8",
