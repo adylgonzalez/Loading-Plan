@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxzgdl5u4cjs3",
+      "updatedAt": 1797989251170,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "46*25",
+      "plate": "KBV 245R",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "04:26",
+      "dateDisplay": "22 Dec 2026 04:26",
+      "bay": "3",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxzfucbykmts5",
       "updatedAt": 1797988353262,
       "bales": "1150",
