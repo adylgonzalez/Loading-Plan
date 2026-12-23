@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxzdjyht0dqhi",
+      "updatedAt": 1797984509537,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KDX 578T",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "03:07",
+      "dateDisplay": "22 Dec 2026 03:07",
+      "bay": "3",
+      "loaders": "",
+      "loadingNotes": "Lotus 20\nAjab 1180",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxzci0gywtla8",
       "updatedAt": 1797982739170,
       "bales": "1230",
