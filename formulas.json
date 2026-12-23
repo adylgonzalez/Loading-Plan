@@ -25,10 +25,10 @@
     },
     {
       "id": "mxzcd68b9dmi6",
-      "updatedAt": 1797982513355,
+      "updatedAt": 1797985624214,
       "bales": "1250",
       "type": "2kg",
-      "formula": "55*8+54*15",
+      "formula": "55*2+56*10+58*10",
       "plate": "KDX 341L",
       "truckType": "Semi Trailer",
       "date": "2026-12-22",
@@ -44,7 +44,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "3",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxz9osyzv76fs",
