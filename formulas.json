@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxzi17sy0rjvj",
+      "updatedAt": 1797992033219,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "48*25",
+      "plate": "KCZ 271W",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "05:12",
+      "dateDisplay": "22 Dec 2026 05:12",
+      "bay": "Babu, Ogicho",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxzgpvzwtqtsk",
       "updatedAt": 1797991339379,
       "bales": "1230",
