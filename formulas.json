@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "mxzjr0h1fc4ft",
+      "updatedAt": 1797994916389,
+      "bales": "1270",
+      "type": "2kg",
+      "formula": "40*5+54*10+53*10",
+      "plate": "KCD 780T",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-22",
+      "time": "06:01",
+      "dateDisplay": "22 Dec 2026 06:01",
+      "bay": "",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxzgdl5u4cjs3",
       "updatedAt": 1797991163781,
       "bales": "1150",
