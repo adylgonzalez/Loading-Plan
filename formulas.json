@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my4b0jvyg0gpc",
+      "updatedAt": 1798282575791,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "62*10+61*10",
+      "plate": "KDX 336L",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-26",
+      "time": "13:54",
+      "dateDisplay": "26 Dec 2026 13:54",
+      "bay": "3",
+      "loaders": "Albright, Wesonga",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mxzjr0h1fc4ft",
       "updatedAt": 1797996923077,
       "bales": "1270",
