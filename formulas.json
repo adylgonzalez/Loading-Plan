@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7wg8o95gpg8",
+      "updatedAt": 1798499978217,
+      "bales": "1210",
+      "type": "2kg",
+      "formula": "40*4+51*10+50*10+40",
+      "plate": "KCK 077X",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "02:18",
+      "dateDisplay": "28 Dec 2026 02:18",
+      "bay": "1",
+      "loaders": "Odongo, Kassim",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7sx4e4xdhhe",
       "updatedAt": 1798497827705,
       "bales": "1300",
