@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7odt5lszqm9",
+      "updatedAt": 1798486427865,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "40*3+50*20+40*2",
+      "plate": "KCJ 015T",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "22:33",
+      "dateDisplay": "28 Dec 2026 22:33",
+      "bay": "3",
+      "loaders": "Isagol, lusweti",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7ocr6i0ddu7",
       "updatedAt": 1798486378650,
       "bales": "1180",
@@ -48,7 +71,7 @@
     },
     {
       "id": "my7mw3ya3vzgg",
-      "updatedAt": 1798483922434,
+      "updatedAt": 1798486432072,
       "bales": "1200",
       "type": "2kg",
       "formula": "40*5+60*16+40",
@@ -69,7 +92,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my7kvg7ptsunq",
