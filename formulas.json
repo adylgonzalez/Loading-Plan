@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7qexjg9vl4h",
+      "updatedAt": 1798489839436,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "70*10+63*5+45*3",
+      "plate": "KCY 087Y",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "23:29",
+      "dateDisplay": "28 Dec 2026 23:29",
+      "bay": "",
+      "loaders": "Odongo, kassim",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7odt5lszqm9",
       "updatedAt": 1798486427865,
       "bales": "1200",
@@ -25,7 +48,7 @@
     },
     {
       "id": "my7ocr6i0ddu7",
-      "updatedAt": 1798486378650,
+      "updatedAt": 1798489474369,
       "bales": "1180",
       "type": "2kg",
       "formula": "54*21+46",
@@ -44,7 +67,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my7nbarn2v72f",
