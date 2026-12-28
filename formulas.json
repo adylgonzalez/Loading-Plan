@@ -1,6 +1,32 @@
 {
   "formulas": [
     {
+      "id": "my7kvg7ptsunq",
+      "updatedAt": 1798480532437,
+      "bales": "1280",
+      "type": "2kg+1kg",
+      "formula": "45*6+67*5+66*5+60*5+45",
+      "plate": "KDS 610Q",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "20:50",
+      "dateDisplay": "28 Dec 2026 20:50",
+      "bay": "3",
+      "loaders": "Isofol, Lusweti",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "1030",
+        "1kg": "250"
+      },
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7jqzuevsgza",
       "updatedAt": 1798479744301,
       "bales": "1230",
