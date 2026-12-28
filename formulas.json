@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7ocr6i0ddu7",
+      "updatedAt": 1798486378650,
+      "bales": "1180",
+      "type": "2kg",
+      "formula": "54*21+46",
+      "plate": "KDZ 135W",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "22:31",
+      "dateDisplay": "28 Dec 2026 22:31",
+      "bay": "2",
+      "loaders": "Okello, Robinson",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7nbarn2v72f",
       "updatedAt": 1798486313738,
       "bales": "590",
