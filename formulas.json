@@ -1,8 +1,31 @@
 {
   "formulas": [
     {
+      "id": "my4ew0ezqoalk",
+      "updatedAt": 1798468296497,
+      "bales": "590",
+      "type": "1kg",
+      "formula": "45*2+50*6+45*4+20",
+      "plate": "KCL 555Z",
+      "truckType": "10 Tonner",
+      "date": "2026-12-26",
+      "time": "15:43",
+      "dateDisplay": "26 Dec 2026 15:43",
+      "bay": "6",
+      "loaders": "",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "done"
+    },
+    {
       "id": "my4d8jxovwi8d",
-      "updatedAt": 1798286308332,
+      "updatedAt": 1798468298209,
       "bales": "590",
       "type": "2kg+1kg",
       "formula": "40*2+50*6+45*4+30",
@@ -24,7 +47,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mxzjem5lkpdl8",
@@ -5553,7 +5576,7 @@
     },
     {
       "id": "my4b0jvyg0gpc",
-      "updatedAt": 1798282575791,
+      "updatedAt": 1798468299104,
       "bales": "1230",
       "type": "2kg",
       "formula": "62*10+61*10",
@@ -5572,7 +5595,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     }
   ]
 }
