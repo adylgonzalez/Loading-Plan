@@ -1,6 +1,33 @@
 {
   "formulas": [
     {
+      "id": "my7jqzuevsgza",
+      "updatedAt": 1798478644982,
+      "bales": "1230",
+      "type": "All",
+      "formula": "52*11+51*8+50*5",
+      "plate": "KBZ 296R",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "20:22",
+      "dateDisplay": "28 Dec 2026 20:22",
+      "bay": "3",
+      "loaders": "Isogol, Lusweti",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "1080",
+        "1kg": "100",
+        "0.5kg": "100"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7j8ynzpn3qv",
       "updatedAt": 1798477803647,
       "bales": "1270",
