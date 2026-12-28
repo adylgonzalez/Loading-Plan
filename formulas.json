@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7sx4e4xdhhe",
+      "updatedAt": 1798494047356,
+      "bales": "1300",
+      "type": "2kg",
+      "formula": "62*19+61*2",
+      "plate": "KDW 453H",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "00:39",
+      "dateDisplay": "28 Dec 2026 00:39",
+      "bay": "3",
+      "loaders": "Isogol, Lusweti",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7qm55dvxeuf",
       "updatedAt": 1798490175889,
       "bales": "585",
