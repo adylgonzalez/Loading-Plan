@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7v9lh1ouqnp",
+      "updatedAt": 1798497988597,
+      "bales": "1100",
+      "type": "2kg",
+      "formula": "30*4+40*3+53*15+35+30",
+      "plate": "KCD 931N",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "01:44",
+      "dateDisplay": "28 Dec 2026 01:44",
+      "bay": "3",
+      "loaders": "Isogol, lusweti",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7sx4e4xdhhe",
       "updatedAt": 1798497827705,
       "bales": "1300",
