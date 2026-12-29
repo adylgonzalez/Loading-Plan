@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "my83ca6dkbnjf",
+      "updatedAt": 1798511550853,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "40*6+54*13+52*4",
+      "plate": "KDJ 108M",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "05:31",
+      "dateDisplay": "28 Dec 2026 05:31",
+      "bay": "1",
+      "loaders": "Kassim, Odongo",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "1150"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my8288hzrw4ag",
       "updatedAt": 1798510960779,
       "bales": "1230",
