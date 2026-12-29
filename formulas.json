@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "my81qa3xu0ist",
-      "updatedAt": 1798508844717,
+      "updatedAt": 1798509465142,
       "bales": "1230",
       "type": "1kg",
-      "formula": "35*2+45+58*9+57*9+45+35",
+      "formula": "62*10+61*10",
       "plate": "KDY 893G",
       "truckType": "Semi Trailer",
       "date": "2026-12-28",
@@ -50,7 +50,7 @@
     },
     {
       "id": "my7zofvmayihm",
-      "updatedAt": 1798505399651,
+      "updatedAt": 1798509603349,
       "bales": "1230",
       "type": "2kg",
       "formula": "50*24+30",
@@ -69,7 +69,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my7yl2utuggg7",
