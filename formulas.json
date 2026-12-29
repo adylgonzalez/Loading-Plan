@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my94dj63za04e",
+      "updatedAt": 1798573754955,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "50*24",
+      "plate": "KBS 724D",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "22:48",
+      "dateDisplay": "29 Dec 2026 22:48",
+      "bay": "1",
+      "loaders": "Abongo, Derrick",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my92ypk3j7714",
       "updatedAt": 1798572516980,
       "bales": "740",
