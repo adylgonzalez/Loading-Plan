@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my7zofvmayihm",
+      "updatedAt": 1798505399651,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "50*24+30",
+      "plate": "KDB 374Z",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "03:49",
+      "dateDisplay": "28 Dec 2026 03:49",
+      "bay": "2",
+      "loaders": "Okello, Robinson",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7yl2utuggg7",
       "updatedAt": 1798503563189,
       "bales": "1270",
@@ -28,7 +51,7 @@
     },
     {
       "id": "my7xmsu6p7zqp",
-      "updatedAt": 1798501963902,
+      "updatedAt": 1798505300906,
       "bales": "1230",
       "type": "2kg",
       "formula": "40*3+51*10+52*10+40*2",
@@ -47,7 +70,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my4ew0ezqoalk",
