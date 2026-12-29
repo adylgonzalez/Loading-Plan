@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my979sl3m0enj",
+      "updatedAt": 1798578619383,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "50*5+55*10+50*8",
+      "plate": "KDJ 932U",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "00:09",
+      "dateDisplay": "29 Dec 2026 00:09",
+      "bay": "1",
+      "loaders": "Abongo, Dereick",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my83ca6dkbnjf",
       "updatedAt": 1798516993483,
       "bales": "1150",
