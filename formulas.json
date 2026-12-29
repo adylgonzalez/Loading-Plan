@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my92ypk3j7714",
+      "updatedAt": 1798571383779,
+      "bales": "740",
+      "type": "2kg",
+      "formula": "44*5+56+58*8",
+      "plate": "KDW 112M",
+      "truckType": "Canter",
+      "date": "2026-12-29",
+      "time": "22:08",
+      "dateDisplay": "29 Dec 2026 22:08",
+      "bay": "1",
+      "loaders": "Abongo, Dereick",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my92b5mci0m4o",
       "updatedAt": 1798570284852,
       "bales": "1230",
