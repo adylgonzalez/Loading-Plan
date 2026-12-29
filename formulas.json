@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "my81qa3xu0ist",
+      "updatedAt": 1798508844717,
+      "bales": "1230",
+      "type": "1kg",
+      "formula": "35*2+45+58*9+57*9+45+35",
+      "plate": "KDY 893G",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "04:44",
+      "dateDisplay": "28 Dec 2026 04:44",
+      "bay": "2",
+      "loaders": "Okello, Robinson",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "1kg": "1230"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my80tgn7cysly",
       "updatedAt": 1798507313539,
       "bales": "1150",
