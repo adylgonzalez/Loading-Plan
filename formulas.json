@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my8288hzrw4ag",
+      "updatedAt": 1798509682439,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "54*2+66*17",
+      "plate": "KBB 307G",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "05:00",
+      "dateDisplay": "28 Dec 2026 05:00",
+      "bay": "3",
+      "loaders": "Lusweti, isogol",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my81qa3xu0ist",
       "updatedAt": 1798509465142,
       "bales": "1230",
@@ -27,7 +50,7 @@
     },
     {
       "id": "my80tgn7cysly",
-      "updatedAt": 1798507313539,
+      "updatedAt": 1798510239595,
       "bales": "1150",
       "type": "2kg",
       "formula": "77*10+76*5",
@@ -46,7 +69,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my7zofvmayihm",
