@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my8yhfp128zdq",
+      "updatedAt": 1798563859381,
+      "bales": "590",
+      "type": "2kg",
+      "formula": "40*2+50*6+45*4+30",
+      "plate": "KCW 369H",
+      "truckType": "10 Tonner",
+      "date": "2026-12-29",
+      "time": "20:03",
+      "dateDisplay": "29 Dec 2026 20:03",
+      "bay": "3",
+      "loaders": "Barongo,",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "2",
+      "status": "unfinished"
+    },
+    {
       "id": "my7wg8o95gpg8",
       "updatedAt": 1798501855187,
       "bales": "1210",
