@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my80tgn7cysly",
+      "updatedAt": 1798507313539,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "77*10+76*5",
+      "plate": "KBP 597L",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-28",
+      "time": "04:21",
+      "dateDisplay": "28 Dec 2026 04:21",
+      "bay": "1",
+      "loaders": "Kassim, Odongo",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my7zofvmayihm",
       "updatedAt": 1798505399651,
       "bales": "1230",
