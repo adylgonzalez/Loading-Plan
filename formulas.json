@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "my9au5nuqgk3k",
+      "updatedAt": 1798584608298,
+      "bales": "1200",
+      "type": "2kg+1kg",
+      "formula": "49*5+62*11+55*3+54*2",
+      "plate": "KCL 997Y",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "01:49",
+      "dateDisplay": "29 Dec 2026 01:49",
+      "bay": "2",
+      "loaders": "Odongo, Majani",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "900"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "3",
+      "status": "unfinished"
+    },
+    {
       "id": "my9apqrlcb8y1",
       "updatedAt": 1798584402369,
       "bales": "590",
