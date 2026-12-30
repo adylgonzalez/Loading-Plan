@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my9hvdmvpahlm",
+      "updatedAt": 1798596422599,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "50*5+49*20",
+      "plate": "KCP 069D",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "05:06",
+      "dateDisplay": "29 Dec 2026 05:06",
+      "bay": "1",
+      "loaders": "Abongo, dereick",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my9hhadwjgmjd",
       "updatedAt": 1798596186208,
       "bales": "1310",
