@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "my9l0y2gpyj6r",
-      "updatedAt": 1798601721208,
+      "updatedAt": 1798655859847,
       "bales": "1200",
       "type": "2kg",
       "formula": "40*2+45+50*19+45+40*2",
@@ -21,7 +21,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my9fd0bio1w4v",
@@ -74,7 +74,7 @@
     },
     {
       "id": "my9edtzjxalc1",
-      "updatedAt": 1798592384770,
+      "updatedAt": 1798655861083,
       "bales": "1230",
       "type": "1kg",
       "formula": "54*11+53*12",
@@ -93,7 +93,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my9cu7931fmez",
