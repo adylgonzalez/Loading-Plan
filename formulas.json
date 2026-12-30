@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my9fd0bio1w4v",
+      "updatedAt": 1798592206302,
+      "bales": "1200",
+      "type": "2kg",
+      "formula": "40*3+50*20+40*2",
+      "plate": "KDT 373E",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "03:55",
+      "dateDisplay": "29 Dec 2026 03:55",
+      "bay": "1",
+      "loaders": "Abongo, Derrick",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my9eyu8kw8y1c",
       "updatedAt": 1798591545236,
       "bales": "1270",
