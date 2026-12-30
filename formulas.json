@@ -2,10 +2,10 @@
   "formulas": [
     {
       "id": "my9hhadwjgmjd",
-      "updatedAt": 1798595765204,
+      "updatedAt": 1798596186208,
       "bales": "1310",
       "type": "2kg",
-      "formula": "70*16+63*2+64",
+      "formula": "60*20+55*2",
       "plate": "KDW 449H",
       "truckType": "Semi Trailer",
       "date": "2026-12-29",
