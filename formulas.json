@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my9i81i1frxv9",
+      "updatedAt": 1798597013401,
+      "bales": "1150",
+      "type": "2kg",
+      "formula": "40*5+50*19",
+      "plate": "KEA 334B",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "05:15",
+      "dateDisplay": "29 Dec 2026 05:15",
+      "bay": "2",
+      "loaders": "Odongo, majani",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my9hvdmvpahlm",
       "updatedAt": 1798596422599,
       "bales": "1230",
