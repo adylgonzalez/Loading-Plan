@@ -1,31 +1,6 @@
 {
   "formulas": [
     {
-      "id": "myaofyebopdvh",
-      "updatedAt": 1798667926499,
-      "plate": "KDJ 932U",
-      "truckType": "Semi Trailer",
-      "bales": "1150",
-      "formula": "30*3+40+50*19+40+30",
-      "products": null,
-      "type": "",
-      "date": "2026-12-31",
-      "time": "00:57",
-      "dateDisplay": "31 Dec 2026 00:57",
-      "bay": "",
-      "loader1": "Okongo",
-      "loader2": "Isogol",
-      "loaders": "Okongo, Isogol",
-      "loadingNotes": "",
-      "docInvoice": false,
-      "docEmpty": false,
-      "docSeals": false,
-      "invoice": "",
-      "emptyBales": "",
-      "seals": "",
-      "status": "unfinished"
-    },
-    {
       "id": "my9l0y2gpyj6r",
       "updatedAt": 1798655859847,
       "bales": "1200",
