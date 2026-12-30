@@ -1,6 +1,32 @@
 {
   "formulas": [
     {
+      "id": "my9eyu8kw8y1c",
+      "updatedAt": 1798591545236,
+      "bales": "1270",
+      "type": "2kg+1kg",
+      "formula": "60*5+52*10+50*9",
+      "plate": "KDW 839Q",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "03:44",
+      "dateDisplay": "29 Dec 2026 03:44",
+      "bay": "3",
+      "loaders": "Barongo, wesonga",
+      "loadingNotes": "",
+      "typeBreakdown": {
+        "2kg": "970",
+        "1kg": "300"
+      },
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my9edtzjxalc1",
       "updatedAt": 1798590565136,
       "bales": "1230",
