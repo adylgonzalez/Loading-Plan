@@ -1,6 +1,29 @@
 {
   "formulas": [
     {
+      "id": "my9edtzjxalc1",
+      "updatedAt": 1798590565136,
+      "bales": "1230",
+      "type": "2kg",
+      "formula": "54*11+53*12",
+      "plate": "KDY 118J",
+      "truckType": "Semi Trailer",
+      "date": "2026-12-29",
+      "time": "03:28",
+      "dateDisplay": "29 Dec 2026 03:28",
+      "bay": "2",
+      "loaders": "Odongo, majani",
+      "loadingNotes": "",
+      "typeBreakdown": null,
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "my9cu7931fmez",
       "updatedAt": 1798587969591,
       "bales": "1230",
