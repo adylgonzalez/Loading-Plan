@@ -27,7 +27,7 @@
     },
     {
       "id": "myef0tyvzwh6c",
-      "updatedAt": 1798893969083,
+      "updatedAt": 1798896581247,
       "plate": "KCL 644Z",
       "truckType": "Semi Trailer",
       "bales": "1150",
@@ -53,7 +53,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "myecacxauy3jg",
