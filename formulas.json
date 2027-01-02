@@ -1,8 +1,33 @@
 {
   "formulas": [
     {
+      "id": "myecacxauy3jg",
+      "updatedAt": 1798889619018,
+      "plate": "KEA 500B",
+      "truckType": "Semi Trailer",
+      "bales": "1230",
+      "formula": "56*20+55*2",
+      "products": null,
+      "type": "",
+      "date": "2027-01-02",
+      "time": "14:27",
+      "dateDisplay": "2 Jan 2027 14:27",
+      "bay": "6",
+      "loader1": "Fadhil",
+      "loader2": "",
+      "loaders": "Fadhil",
+      "loadingNotes": "",
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "myeb3h4h3ggml",
-      "updatedAt": 1798887373940,
+      "updatedAt": 1798892027184,
       "plate": "KDX 341L",
       "truckType": "Semi Trailer",
       "bales": "1250",
@@ -36,7 +61,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "3",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "mye6944vkcmoc",
