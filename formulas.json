@@ -1,6 +1,31 @@
 {
   "formulas": [
     {
+      "id": "myef3ow0hv5vc",
+      "updatedAt": 1798894102464,
+      "plate": "KDD 502R",
+      "truckType": "Semi Trailer",
+      "bales": "2300",
+      "formula": "60*5+95*20+50*2",
+      "products": null,
+      "type": "",
+      "date": "2027-01-02",
+      "time": "15:47",
+      "dateDisplay": "2 Jan 2027 15:47",
+      "bay": "4",
+      "loader1": "Fanuel",
+      "loader2": "Omar",
+      "loaders": "Fanuel, Omar",
+      "loadingNotes": "",
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "myef0tyvzwh6c",
       "updatedAt": 1798893969083,
       "plate": "KCL 644Z",
