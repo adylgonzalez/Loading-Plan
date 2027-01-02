@@ -1,6 +1,44 @@
 {
   "formulas": [
     {
+      "id": "myeb3h4h3ggml",
+      "updatedAt": 1798887373940,
+      "plate": "KDX 341L",
+      "truckType": "Semi Trailer",
+      "bales": "1250",
+      "formula": "57*18+56*4",
+      "products": [
+        {
+          "name": "Ajab HBF 2KG",
+          "qty": 350
+        },
+        {
+          "name": "Ajab HBF 1KG",
+          "qty": 700
+        },
+        {
+          "name": "Ajab HBF 0.5KG",
+          "qty": 400
+        }
+      ],
+      "type": "Ajab HBF 2KG+Ajab HBF 1KG+Ajab HBF 0.5KG",
+      "date": "2027-01-02",
+      "time": "13:54",
+      "dateDisplay": "2 Jan 2027 13:54",
+      "bay": "4",
+      "loader1": "Omar",
+      "loader2": "Fanuel",
+      "loaders": "Omar, Fanuel",
+      "loadingNotes": "",
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "3",
+      "status": "unfinished"
+    },
+    {
       "id": "mye6944vkcmoc",
       "updatedAt": 1798882047886,
       "plate": "KDY 026S",
