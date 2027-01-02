@@ -2,7 +2,7 @@
   "formulas": [
     {
       "id": "mye12gvaev559",
-      "updatedAt": 1798870530794,
+      "updatedAt": 1798870741116,
       "plate": "KBZ 948H",
       "truckType": "Canter",
       "bales": "490",
@@ -18,9 +18,9 @@
       "time": "09:14",
       "dateDisplay": "2 Jan 2027 09:14",
       "bay": "4",
-      "loader1": "",
-      "loader2": "",
-      "loaders": "",
+      "loader1": "Kennedy",
+      "loader2": "McMillan",
+      "loaders": "Kennedy, McMillan",
       "loadingNotes": "",
       "docInvoice": false,
       "docEmpty": false,
