@@ -1,8 +1,33 @@
 {
   "formulas": [
     {
+      "id": "myehkt3gkx7h6",
+      "updatedAt": 1798898260301,
+      "plate": "KCS 055Y",
+      "truckType": "Semi Trailer",
+      "bales": "1140",
+      "formula": "60*5+56*15",
+      "products": null,
+      "type": "",
+      "date": "2027-01-02",
+      "time": "16:55",
+      "dateDisplay": "2 Jan 2027 16:55",
+      "bay": "5",
+      "loader1": "Omar",
+      "loader2": "Fanuel",
+      "loaders": "Omar, Fanuel",
+      "loadingNotes": "Lotus 1kg 840\n05kg 600",
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": true,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "7",
+      "status": "unfinished"
+    },
+    {
       "id": "myef3ow0hv5vc",
-      "updatedAt": 1798894102464,
+      "updatedAt": 1798897404697,
       "plate": "KDD 502R",
       "truckType": "Semi Trailer",
       "bales": "2300",
@@ -23,7 +48,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "myef0tyvzwh6c",
