@@ -1,8 +1,33 @@
 {
   "formulas": [
     {
+      "id": "mye3vp4rj1ux8",
+      "updatedAt": 1798875253756,
+      "plate": "KDT 602R",
+      "truckType": "Semi Trailer",
+      "bales": "1230",
+      "formula": "57*10+56*10+50*2",
+      "products": null,
+      "type": "",
+      "date": "2027-01-02",
+      "time": "10:32",
+      "dateDisplay": "2 Jan 2027 10:32",
+      "bay": "4",
+      "loader1": "Fanuel",
+      "loader2": "Babu",
+      "loaders": "Fanuel, Babu",
+      "loadingNotes": "Ajab mandazi 630",
+      "docInvoice": false,
+      "docEmpty": true,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "mye12gvaev559",
-      "updatedAt": 1798870741116,
+      "updatedAt": 1798875259126,
       "plate": "KBZ 948H",
       "truckType": "Canter",
       "bales": "490",
@@ -28,7 +53,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "my9l0y2gpyj6r",
