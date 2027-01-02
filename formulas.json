@@ -1,8 +1,38 @@
 {
   "formulas": [
     {
+      "id": "myef0tyvzwh6c",
+      "updatedAt": 1798893969083,
+      "plate": "KCL 644Z",
+      "truckType": "Semi Trailer",
+      "bales": "1150",
+      "formula": "49*5+62*11+56*3+55",
+      "products": [
+        {
+          "name": "Umi maize PP 1KG",
+          "qty": 1150
+        }
+      ],
+      "type": "Umi maize PP 1KG",
+      "date": "2027-01-02",
+      "time": "15:44",
+      "dateDisplay": "2 Jan 2027 15:44",
+      "bay": "6",
+      "loader1": "Fadhil",
+      "loader2": "Gilbert",
+      "loaders": "Fadhil, Gilbert",
+      "loadingNotes": "",
+      "docInvoice": true,
+      "docEmpty": false,
+      "docSeals": false,
+      "invoice": "",
+      "emptyBales": "",
+      "seals": "",
+      "status": "unfinished"
+    },
+    {
       "id": "myecacxauy3jg",
-      "updatedAt": 1798889619018,
+      "updatedAt": 1798892364419,
       "plate": "KEA 500B",
       "truckType": "Semi Trailer",
       "bales": "1230",
@@ -23,7 +53,7 @@
       "invoice": "",
       "emptyBales": "",
       "seals": "",
-      "status": "unfinished"
+      "status": "done"
     },
     {
       "id": "myeb3h4h3ggml",
